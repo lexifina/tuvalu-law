@@ -1,0 +1,7 @@
+1
+Short title and commencement
+(1)
+This Act is cited as the Food Safety Act 2006.
+(2)
+This Act shall come into force on such date as the Minister may by notice
+appoint.

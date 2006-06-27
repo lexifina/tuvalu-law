@@ -1,0 +1,9 @@
+31
+Cost of analysis
+The court may, in case of a conviction, award the cost of analysis against the
+defendant as part of the costs of the prosecution.
+Section 32
+
+Act ?? of 2006
+
+
