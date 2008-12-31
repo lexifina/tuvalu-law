@@ -1,0 +1,6 @@
+10
+Proportionate Prices
+Where the quantity of the commodity sold or offered for sale is greater or less than
+the quantity specified in an order made under section 6(1) such commodity shall,
+subject to any express provision to the contrary in the order, be sold or offered for
+sale at the proportionately increased or diminished price as the case may be.
