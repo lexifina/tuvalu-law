@@ -1,0 +1,39 @@
+2
+Interpretation
+(1)
+Any reference in this Act to the provisions of this Act shall unless the context
+otherwise requires include a reference to rules of court made for the purposes
+of this Act.
+(2)
+In this Act unless the context otherwise requires —
+“agent” when used in relation to the Crown includes an independent
+contractor employed by the Crown;
+“civil proceedings” includes proceedings in the High Court, magistrate's
+courts or lands courts for the recovery of fines and penalties but does not
+include proceedings of a nature such as in England are taken on the Crown
+side of the Queen's Bench Division of Her Majesty's High Court of Justice;
+
+
+
+“Government vessel” means any vessel of which the beneficial interest is
+vested in Her Majesty in right of Her Majesty's Government in Tuvalu or
+which is for the time being demised or sub demised to or in the exclusive
+possession of Her Majesty in that right;
+“officer” in relation to the Crown includes any public officer;
+“order” includes a judgment, decree, rule, award or declaration;
+“prescribed” means prescribed by rules of court;
+“proceedings against the Crown” includes any claim by way of set-off or
+counterclaim raised in proceedings by the Crown;
+“rules of court” means rules made by the authority having for the time being
+the power to make rules and orders regulating the practice and procedure of
+the High Court, magistrate's courts or lands courts as the case may be;
+“statutory duty” means any duty imposed by or under any written law.
+(3)
+Any reference in Part IV or Part V to civil proceedings by or against the
+Crown or to civil proceedings to which the Crown is party shall be construed
+as including a reference to civil proceedings to which the Attorney-General or
+any Government department or any public officer as such is a party:
+Provided that the Crown shall not for the purposes of Part IV or Part V be
+deemed to be party to any proceedings by reason only that they are brought by
+the Attorney-General upon the relation of some other person.
+PART II - SUBSTANTIVE LAW

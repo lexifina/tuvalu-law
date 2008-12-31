@@ -1,0 +1,11 @@
+33
+Pending proceedings
+Save as otherwise expressly provided the provisions of this Act shall not affect
+proceedings by or against the Crown which have been instituted before the
+commencement of this Act; and for the purposes of this section proceedings against
+the Crown by petition of right shall be deemed to have been so instituted if a petition
+
+
+
+of right with respect to the matter in question has been filed for submission to the
+Governor before the commencement of this Act.
