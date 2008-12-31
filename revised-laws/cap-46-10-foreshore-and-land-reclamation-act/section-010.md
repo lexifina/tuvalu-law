@@ -1,0 +1,5 @@
+10
+Agreements relating to reclaimed land
+The Minister may enter into an agreement with any person either before or after the
+completion of an undertaking for the sale, lease or the granting of any other rights
+over the reclaimed land or other works.

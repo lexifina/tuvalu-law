@@ -1,0 +1,10 @@
+11
+Landowner's liberty to fill foreshore not to constitute a right
+(1)
+Without prejudice to any public or private rights that may be affected thereby,
+this Act shall not apply to the filling by a landowner of the whole or any
+portion of the foreshore that borders on his land.
+(2)
+Nothing in subsection (1) shall be deemed to recognise or create any right or
+claim, or any greater right or claim than but for that subsection would exist
+and be recognised and enforceable by action in court.
