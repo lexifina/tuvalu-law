@@ -1,0 +1,17 @@
+62
+Records to be maintained of minerals
+(1)
+The Minister shall maintain records of all mineral rights issued under the Act
+in sufficient detail to show —
+(a)
+the name of the holder of the mineral right;
+(b)
+the area subject to the mineral right;
+(c)
+the date of issue and duration of the mineral right; and
+(d)
+the mineral for which the right is granted.
+(2)
+Records maintained under subsection (1) shall be open to inspection by
+members of the public during normal government office hours, and members
+of the public shall be permitted to take copies thereof.

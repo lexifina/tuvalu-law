@@ -1,0 +1,25 @@
+15
+Consideration of application for prospecting licence
+(1)
+No prospecting licence shall be granted to an applicant unless the Minister is
+satisfied that —
+(a)
+the applicant has adequate financial resources, technical competence
+and experience to carry on effective prospecting operations;
+(b)
+the proposed programme of prospecting operations is adequate;
+(c)
+the applicant's proposals for the employment and training of Tuvaluans
+are adequate;
+(d)
+the proposed prospecting area does not overlap an existing prospecting
+area or mining area unless the application is for a different mineral;
+(e)
+the applicant is not in default; and
+(f)
+the applicant is able and willing to comply with any term or condition
+applicable to a prospecting licence.
+(2)
+The Minister may cause such investigations to be made or such negotiations
+or consultations to be carried on as he may deem necessary to enable him to
+decide whether or not to grant a prospecting licence.

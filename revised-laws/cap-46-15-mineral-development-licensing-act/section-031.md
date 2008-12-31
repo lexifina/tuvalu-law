@@ -1,0 +1,15 @@
+31
+Content of mining licence
+(1)
+Every mining licence issued under section 28 shall be published in the
+Gazette and shall —
+(a)
+include a description and plan of the area and the name of the minerals
+to which it relates;
+(b)
+state the period for which it is granted; and
+(c)
+include the terms and conditions upon which it is granted.
+(2)
+There shall be appended to a mining licence a programme of mining
+operations.

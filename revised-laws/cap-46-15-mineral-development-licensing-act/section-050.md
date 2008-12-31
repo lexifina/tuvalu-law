@@ -1,0 +1,12 @@
+50
+Provisional royalty
+(1)
+Where, for any reason, it is impracticable to assess the amount of any royalty
+due, the Minister may assess a provisional royalty.
+(2)
+When any royalty due has been ascertained, the holder of the mining licence
+concerned shall pay any sum which may be required to complete such
+ascertained royalty or be entitled to be repaid any sum paid in excess of the
+ascertained royalty as the case may be.
+
+

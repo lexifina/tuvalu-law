@@ -1,0 +1,7 @@
+26
+Removal and disposal of minerals
+The holder of a prospecting licence shall not, without the written permission of the
+Minister and subject to such conditions as he may determine, remove any mineral
+from a prospecting area except for the purpose of having such mineral analysed,
+determining its value or to conduct tests thereon.
+PART VI - MINING LICENCES

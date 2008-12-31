@@ -1,0 +1,41 @@
+14
+Acquisition of rights to prospect
+(1)
+Subject to the provisions of this Act the Minister may in his discretion grant
+to any person who makes application in accordance with subsection (2) a
+prospecting licence over any area in Tuvalu.
+(2)
+An application for a prospecting licence shall be in writing and the applicant
+shall provide the following information —
+(a)
+his full name and nationality and in the case of an application by a
+partnership or other association of persons, the full names and
+nationalities of all partners or of all such persons, or, in the case of an
+application by a corporate body, the registered name of such body;
+(b)
+in the case of a corporate body, the full names and nationalities of the
+directors or officers and the full name and nationality of any
+shareholder who is the beneficial owner of more than 5 per cent of the
+issued capital;
+(c)
+full information as to his financial status, technical competence and
+experience;
+(d)
+a description of the area over which a prospecting licence is sought,
+together with a plan thereof to such specification as the Minister may
+require or as may be prescribed;
+
+
+
+(e)
+the name of the minerals for which he wishes to prospect;
+(f)
+the period for which the prospecting licence is required;
+(g)
+a proposed programme of prospecting operations and the estimated cost
+thereof;
+(h)
+the applicant's proposals with regard to the employment and training of
+Tuvaluans;
+(i)
+such further information as the Minister may require.
