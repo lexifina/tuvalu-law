@@ -1,0 +1,4 @@
+55
+Reasonable time a question of fact
+Where, by this Act, any reference is made to a reasonable time, the question of what
+is a reasonable time is a question of fact.
