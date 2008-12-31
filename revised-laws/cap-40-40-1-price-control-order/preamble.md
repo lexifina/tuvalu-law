@@ -1,0 +1,11 @@
+!
+"
+CAP. 40.40.1 Order 1
+
+#
+
+!
+"
+PRICE CONTROL ORDER1
+MADE UNDER SECTION 6(1) OF THE PRICE CONTROL ACT
+Commencement [20th October 2008]
