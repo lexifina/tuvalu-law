@@ -1,0 +1,6 @@
+12
+Decision in absence of owner
+Where any person upon whom a notice or summons has been or is deemed to have
+been served does not appear at the time appointed, a decision may be given in his
+absence and such decision shall be as effectual as if given after a hearing in the
+presence of such person.

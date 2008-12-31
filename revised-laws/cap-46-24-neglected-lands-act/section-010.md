@@ -1,0 +1,18 @@
+10
+Matters to be considered in determining compensation
+In determining the amount of compensation to be awarded for land acquired under
+this Act, the lands court shall take into consideration —
+(i)
+the market value of the land at the date of the notice to show cause why
+the land is not neglected; and if a market value does not exist on any
+island then the court shall have regard to the value of the land as based
+on the fertility classification of the land as graded in the records of the
+lands court;
+(ii)
+the damage sustained by the owner by reason of the taking of any
+standing crops or trees which may be on the land at the time of taking
+possession thereof;
+(iii)
+if in consequence of the acquisition of the land, the owner is compelled
+to change his residence or place of business, the reasonable expenses, if
+any, incidental to such change.
