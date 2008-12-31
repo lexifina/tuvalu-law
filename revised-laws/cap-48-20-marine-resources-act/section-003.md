@@ -1,0 +1,2 @@
+3 Objectives of the Act
+PART II - ADMINISTRATION AND AUTHORITY
