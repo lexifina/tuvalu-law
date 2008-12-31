@@ -1,0 +1,8 @@
+4
+Society to be a body corporate
+The Society shall be a body corporate under the name of the Tuvalu Red Cross
+Society, having perpetual succession and a common seal, with power to sue and be
+sued, purchase, acquire, hold, manage and dispose of movable and immovable
+property, and to enter into any such contracts as it may consider to be necessary or
+expedient for the purpose of performing its functions or achieving its objects under
+this Act.
