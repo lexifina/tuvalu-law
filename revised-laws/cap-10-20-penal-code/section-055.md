@@ -1,0 +1,14 @@
+55
+Aiding prisoners of war to escape
+Any person who —
+(a)
+knowingly and advisedly aids an alien enemy of Her Majesty, being a
+prisoner of war in Tuvalu, whether such prisoner is confined in a prison
+or elsewhere, or is suffered to be at large on his parole, to escape from
+his prison or place of confinement, or, if he is at large on his parole, to
+escape from Tuvalu, shall be guilty of a felony, and shall be liable to
+imprisonment for life;
+(b)
+negligently and unlawfully permits the escape of any such person as is
+mentioned in the last preceding paragraph,
+shall be guilty of a misdemeanour.

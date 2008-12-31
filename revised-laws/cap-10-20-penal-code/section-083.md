@@ -1,0 +1,15 @@
+83
+Threatening violence
+(1)
+Any person who —
+(a)
+with intent to intimidate or annoy any person, threatens to break or
+injure a dwelling-house; or
+(b)
+with intent to alarm any person in a dwelling-house, discharges loaded
+firearms or commits any other breach of the peace,
+shall be guilty of a misdemeanour, and shall be liable to imprisonment for 1
+year.
+(2)
+If the offence under this section is committed in the night the offender shall be
+liable to imprisonment for 2 years.

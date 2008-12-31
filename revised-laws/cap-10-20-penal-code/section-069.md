@@ -1,0 +1,9 @@
+69
+Punishment for disobeying orders under section 68
+(1)
+Any person who contravenes an order made under section 68 shall be liable
+on summary conviction to imprisonment for 6 months and to a fine of $50.
+(2)
+Nothing in this Act shall affect the power of the court to punish any person
+contravening an order made under this section for contempt of court:
+Provided that no person shall be punished twice for the same offence.

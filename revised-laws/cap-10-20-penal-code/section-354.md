@@ -1,0 +1,4 @@
+354 Evidence of coin being counterfeit
+Where a person is charged with an offence against this Part the fact that a coin
+produced in evidence against him is false or counterfeit may be proved by the
+evidence of any credible witness.

@@ -1,0 +1,8 @@
+73
+Discharge of prohibition order
+The owner of any prohibited publication delivered or seized under this section may,
+at any time within 14 days after the order, delivery or seizure, petition the court for
+the discharge of the prohibition order and the court, if on the hearing of the petition
+it decides that the prohibition order ought not to have been made, shall discharge the
+order and shall order the prohibited publication delivered by or seized from the
+petitioner to be returned to him.

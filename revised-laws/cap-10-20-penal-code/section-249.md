@@ -1,0 +1,5 @@
+249 Unlawful compulsory labour
+Any person who unlawfully compels any person to labour against the will of that
+person is guilty of a misdemeanour.
+PART XXVII - LARCENY, EMBEZZLEMENT AND
+CONVERSION

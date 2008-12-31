@@ -1,0 +1,3 @@
+130 Attempt
+Any person who attempts to commit rape is guilty of a felony, and shall be liable to
+imprisonment for 7 years.

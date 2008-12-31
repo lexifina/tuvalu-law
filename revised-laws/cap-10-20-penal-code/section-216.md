@@ -1,0 +1,6 @@
+216 Disabling in order to commit felony or misdemeanour
+Any person who, by any means calculated to choke, suffocate or strangle, and with
+intent to commit or facilitate the commission of a felony or misdemeanour, or to
+facilitate the flight of an offender after the commission or attempted commission of
+a felony or misdemeanour, renders or attempt to render any person incapable of
+resistance, is guilty of a felony, and shall be liable to imprisonment for life.

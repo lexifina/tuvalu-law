@@ -1,0 +1,4 @@
+176 Negligent act likely to spread infection of disease dangerous to life
+Any person who unlawfully or negligently does any act which is likely, and which
+he knows or has reason to believe to be likely to spread the infection of any disease
+dangerous to life is guilty of a misdemeanour.

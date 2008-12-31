@@ -1,0 +1,6 @@
+236 Danger or obstruction in public way or line of navigation
+Any person who by doing any act, or by omitting to take reasonable care with any
+property in his possession or under his charge, causes danger, obstruction or injury
+to any person in any public way or public line of navigation, is liable to a fine not
+exceeding $1,000.18
+PART XXV - ASSAULTS

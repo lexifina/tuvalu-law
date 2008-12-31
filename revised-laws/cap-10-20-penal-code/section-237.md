@@ -1,0 +1,4 @@
+237 Common assaults
+Any person who unlawfully assaults another is guilty of a misdemeanour, and, if the
+assault is not committed in circumstances for which a greater punishment is
+provided in this Code, shall be liable to imprisonment for 6 months.

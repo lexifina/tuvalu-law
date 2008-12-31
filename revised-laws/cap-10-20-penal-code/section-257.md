@@ -1,0 +1,4 @@
+257 Larceny of electricity
+Any person who maliciously or fraudulently abstracts, causes to be wasted or
+diverted, consumes or uses any electricity is guilty of a felony, and shall be liable to
+be punished as in the case of simple larceny.

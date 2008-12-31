@@ -1,0 +1,4 @@
+370 Consent to prosecution
+A prosecution for an offence under this Part shall not be instituted without the
+sanction of the Attorney-General.
+PART XXXIX - ATTEMPTS

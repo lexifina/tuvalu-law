@@ -1,0 +1,4 @@
+221 Attempting to injure by explosive substances
+Any person who unlawfully, and with intent to do any harm to another, puts any
+explosive substance in any place whatever, is guilty of a felony and shall be liable to
+imprisonment for 14 years.

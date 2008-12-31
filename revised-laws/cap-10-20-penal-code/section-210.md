@@ -1,0 +1,4 @@
+210 Written threats to murder
+Any person who, knowing the contents thereof; directly or indirectly causes any
+person to receive any writing threatening to kill any person is guilty of a felony, and
+shall be liable to imprisonment for 10 years.

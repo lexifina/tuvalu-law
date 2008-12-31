@@ -1,0 +1,10 @@
+291 Sacrilege
+Any person who —
+(a)
+breaks and enters any place of divine worship and commits any felony
+therein; or
+(b)
+breaks out of any place of divine worship having committed any felony
+therein,
+is guilty of the felony called sacrilege, and shall be liable to imprisonment for 14
+years.

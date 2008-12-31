@@ -1,0 +1,6 @@
+161 Definition of sexual intercourse
+Whenever, upon the trial for any offence punishable under this Code, it may be
+necessary to prove sexual intercourse, it shall not be necessary to prove the
+completion of the intercourse by the actual emission of seed but the intercourse shall
+be deemed complete upon proof of penetration only.
+PART XVII - OFFENCES RELATING TO MARRIAGE

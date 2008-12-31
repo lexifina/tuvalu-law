@@ -1,0 +1,37 @@
+167 Idle and disorderly person
+The following persons —
+(a)
+any person who, having no visible means of support or sufficient lawful
+means, shall not (being thereunto required by any magistrate or who,
+being duly summoned for such purpose, shall be brought before any
+magistrate) give a good account of his means of support to the
+satisfaction of such magistrate;
+(b)
+any person wandering abroad or placing himself in any street to beg or
+gather alms or causing or procuring or encouraging any child so to do;
+(c)
+any common prostitute behaving in a disorderly or indecent manner in
+any public place;
+(d)
+any person who is drunk or disorderly in any public place or who on the
+premises of any police station or in any public place behaves in a
+riotous or disorderly manner, and every person in any other place
+whatsoever assembles together with others and while so assembled
+behaves in a riotous or disorderly manner;
+(e)
+any person who without lawful excuse publicly does any indecent act;
+(f)
+any person who in any public place solicits for immoral purposes; and
+(g)
+any person wandering about and endeavouring by the exposure of
+wounds or deformation to obtain or gather alms,
+are deemed idle and disorderly persons, and shall be liable to imprisonment
+for 2 months or to a fine of $20:
+Provided that in the event of conviction under this section the magistrate may
+in addition to or in lieu of any fine or imprisonment imposed as aforesaid by
+
+
+order direct that the person convicted, not being ordinarily resident within the
+place or district in which such person is ordinarily resident and that he shall
+reside there for such period not exceeding 1 year as may be specified in such
+order.

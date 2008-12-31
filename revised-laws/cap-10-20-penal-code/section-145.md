@@ -1,0 +1,23 @@
+145 Male person living on earnings of prostitution or persistently soliciting
+(1)
+Every male person who —
+(a)
+knowingly lives wholly or in part on the earnings of prostitution; or
+(b)
+in any public place persistently solicits or importunes for immoral
+purposes,
+shall be guilty of a misdemeanour.
+(2)
+Where a male person is proved to live with or to be habitually in the company
+of a prostitute or is proved to have exercised control, direction or influence
+over the movements of a prostitute in such a manner as to show that he is
+aiding, abetting or compelling her prostitution with any other person, or
+generally, he shall, unless he shall satisfy the court to the contrary be deemed
+to be knowingly living on the earnings of prostitution.
+
+
+146 Woman for gain controlling, etc., prostitution of another woman
+Every woman who is proved to have, for the purpose of gain, exercises control,
+direction or influence over the movements of the prostitute in such a manner as to
+show that she is aiding, abetting or compelling her prostitution with any other
+person, or generally, shall be guilty of a misdemeanour.

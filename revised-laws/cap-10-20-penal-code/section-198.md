@@ -1,0 +1,7 @@
+198 Provocation
+Where on a charge of murder there is evidence on which the court finds that the
+person charged was provoked (whether by things done or by things said or by both
+together) to lose his self-control, the question whether the provocation was enough
+to make a reasonable man do as he did shall be determined by the court; and in
+determining that question there shall be taken into account everything both done and
+said according to the effect which it would have on a reasonable man.

@@ -1,0 +1,5 @@
+282 Killing animals with intent to steal
+Any person who wilfully kills any animal with intent to steal the carcase, skin or any
+part of the animal killed, is guilty of felony, and shall be liable to the same
+punishment as if he had stolen such animal, provided that the offence of stealing the
+animal so killed would have amounted to felony.

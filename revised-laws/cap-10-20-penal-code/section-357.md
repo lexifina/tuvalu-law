@@ -1,0 +1,6 @@
+357 Mutilating or defacing currency notes
+Any person who, without lawful authority or excuse, the proof whereof lies on the
+accused, mutilates or in any way defaces a currency note, whether by writing,
+printing, drawing of stamping thereon, or by attaching or affixing thereto anything in
+the nature or form of an advertisement, is guilty of a misdemeanour, and shall be
+liable to a fine of $40.

@@ -1,0 +1,4 @@
+255 Larceny of will
+Any person who steals any will, codicil or other testamentary instrument, either of a
+dead or of a living person, is guilty of a felony, and shall be liable to imprisonment
+for life.

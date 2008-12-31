@@ -1,0 +1,16 @@
+37
+Residence Orders
+(1)
+Where any person is liable for an offence the High Court or a magistrates
+court may, in addition to or instead of any penalty imposed in respect of that
+offence, by order direct that such person be conveyed to his place or island of
+origin in Tuvalu or the place or island in Tuvalu in which such is ordinarily
+resident and that he reside there for such period not exceeding 1 year as may
+be specified in the order.
+(2)
+Where an order under subsection (1) is made additional to a sentence of
+imprisonment the order shall take effect forthwith upon the termination of the
+sentence of imprisonment.
+(3)
+Any person who being subject to an order under subsection (1) contravenes
+that order shall be liable to imprisonment for 6 months.

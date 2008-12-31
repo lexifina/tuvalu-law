@@ -1,0 +1,17 @@
+341 Purchasing or having in possession certain paper before it had been
+stamped and issued
+Any person who, without lawful authority or excuse, the proof whereof lies on the
+accused, purchases, receives, or knowingly has in his custody or possession —
+(a)
+any special paper provided and used for making currency notes,
+treasury bills or any revenue paper before such paper has been duly
+stamped, signed, and issued for public use; or
+(b)
+any die peculiarly used in the manufacture of any such paper; or
+(c)
+any facsimile of the signature on or the design of any currency notes
+which are lawful tender in Tuvalu; or
+(d)
+any unfinished or incomplete currency note purporting to be similar to a
+currency note which is lawful tender in Tuvalu,
+is guilty of a misdemeanour.

@@ -1,0 +1,14 @@
+259 Larceny of postal packets
+Any person who —
+(a)
+steals a mail bag; or
+(b)
+steals from a mail bag, post office, post office letter box, officer of the
+post office, or mail, any postal packet in course of transmission by Post;
+or
+(c)
+steals any chattel, money or valuable security out of a postal packet in
+course of transmission by post; or
+(d)
+stops a mail with intent to rob the mail,
+is guilty of a felony, and shall be liable to imprisonment for 10 years.

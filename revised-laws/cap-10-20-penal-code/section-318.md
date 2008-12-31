@@ -1,0 +1,3 @@
+318 Injuring animals
+Any person who wilfully and unlawfully kills, maims or wounds any animal or bird
+capable of being stolen, is guilty of a misdemeanour.

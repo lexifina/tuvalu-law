@@ -1,0 +1,9 @@
+378 Other conspiracies
+Any person who conspires with another to effect any of the purposes following, that
+is to say —
+(a)
+to effect any unlawful purpose; or
+(b)
+to effect any lawful purpose by any unlawful means,
+is guilty of a misdemeanour.
+PART XLI - ACCESSORIES AFTER THE FACT

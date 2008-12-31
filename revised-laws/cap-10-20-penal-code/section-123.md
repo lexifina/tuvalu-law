@@ -1,0 +1,6 @@
+123 Insult to religion of any class
+Any person who destroys, damages or defiles any place of worship or any object
+which is held sacred by any class of persons any class with the intention of thereby
+insulting the religion of any class of persons or with the knowledge that any class of
+persons is likely to consider such destruction, damage or defilement as an insult to
+their religion shall be guilty of a misdemeanour.

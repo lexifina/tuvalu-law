@@ -1,0 +1,6 @@
+75
+Power to prohibit importation of publication
+If the Minister is of opinion that the importation of any publication would be
+contrary to the public interest he may, by notice, prohibit the importation of such
+publication, and in the case of a periodical publication may, by the same or
+subsequent notice, prohibit the importation of any past or future issue thereof.

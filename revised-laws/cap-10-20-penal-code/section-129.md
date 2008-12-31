@@ -1,0 +1,3 @@
+129 Punishment of rape
+Any person who commits the offence of rape shall be liable to imprisonment for life.
+

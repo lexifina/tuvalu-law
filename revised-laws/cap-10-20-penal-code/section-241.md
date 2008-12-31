@@ -1,0 +1,9 @@
+241 Definition of kidnapping and abduction
+For the purposes of this Part —
+(a)
+any person who conveys any person beyond the limits of Tuvalu
+without the consent of that person, or of some person legally authorised
+to consent on behalf of that person, is said to kidnap that person; and
+(b)
+any person who by force compels, or by any deceitful means induces,
+any person to go from any place, is said to abduct that person.
