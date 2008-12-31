@@ -1,0 +1,5 @@
+ENDNOTES
+
+1 LN 28/1976
+Amended by LN 5/1991
+2 Amended by LN 5/1991
