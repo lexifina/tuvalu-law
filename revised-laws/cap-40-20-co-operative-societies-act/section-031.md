@@ -1,0 +1,16 @@
+31
+Liability of past member and estate of deceased member for debts of
+society
+(1)
+The liability of a past member for the debts of a registered society as they
+existed on the date on which he ceased to be a member shall not continue for
+a period of more than 1 year reckoned from that date.
+(2)
+The estate of a deceased member shall not be liable for the debts of the
+society as they existed on the date of his decease for, a period of more than 1
+year reckoned from the date of his decease.
+
+
+
+PART V - PROPERTY AND FUNDS OF REGISTERED
+SOCIETIES

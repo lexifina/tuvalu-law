@@ -1,0 +1,5 @@
+11
+Address of society
+Every registered society shall have an address, registered in accordance with the
+regulations, to which all notices and communications may be sent, and shall send to
+the Registrar notice of every change of that address.

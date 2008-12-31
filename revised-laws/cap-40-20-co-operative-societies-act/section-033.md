@@ -1,0 +1,5 @@
+33
+Deposits and loans received by a registered society
+A registered society shall receive deposits and loans from persons who are not
+members only to such extent and under such conditions as may be prescribed by the
+regulations or by-laws.

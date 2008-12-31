@@ -1,0 +1,6 @@
+12
+Copy of Act, regulation, by-laws, etc., to be open to inspection
+Every registered society shall keep a copy, written both in English and in the
+vernacular of the place where its registered office is situated, of this Act and of the
+regulations and of its by-laws and a list of its members open to inspection, free of
+charge, at all reasonable times at the registered address of the society.

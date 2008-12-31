@@ -1,0 +1,4 @@
+29
+No individual to hold more than one-fifth of share capital of any society
+No member, other than a registered society, shall hold more than one-fifth of the
+share capital of any co-operative society.
