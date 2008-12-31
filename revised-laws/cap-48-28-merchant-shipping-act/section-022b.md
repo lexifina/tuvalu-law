@@ -1,0 +1,5 @@
+22B Compatible Registries
+Whenever it appears to the Minister that the provisions of the law of a State with
+regards to bareboat charter registration are compatible with the provisions of this
+Act, he may declare the ship registry of that State to be a compatible registry for the
+purposes of this Part of this Act.

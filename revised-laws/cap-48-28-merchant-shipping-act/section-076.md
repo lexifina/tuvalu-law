@@ -1,0 +1,10 @@
+76
+Certificate of competency
+(1)
+Subject to this Act the prescribed authority may issue a certificate of
+competency in the prescribed manner to a person attaining such standard as
+may be prescribed.
+(2)
+A certificate of competency issued under this section is evidence that the
+person to whom the certificate is issued is of the qualification or grade
+specified in the certificate.

@@ -1,0 +1,5 @@
+83
+Prohibition on seeking rewards for employment
+A person who demands or receives, directly or indirectly, from another person
+seeking employment as a seaman any remuneration or reward, whether in cash or
+otherwise, for providing employment to that other person is guilty of an offence.

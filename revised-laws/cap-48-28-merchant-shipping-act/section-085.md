@@ -1,0 +1,4 @@
+85
+Agreements as to wages
+Subject to this Act, a seaman shall be paid wages in accordance with the terms of a
+crew agreement.

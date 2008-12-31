@@ -1,0 +1,6 @@
+112 Seaman’s Discharge Book
+(1)
+The Registrar of Seamen may issue to a person a book to be known as a
+Seaman’s Discharge Book.
+(2)
+A Seaman’s Discharge Book shall be in the prescribed form.
