@@ -1,0 +1,5 @@
+14
+Penalty
+Every person who acts in contravention of or fails to comply with any of the
+provisions of this Act or of any conditions of any licence or permit granted under
+this Act shall be liable to a fine of $100 and to imprisonment for 6 months.
