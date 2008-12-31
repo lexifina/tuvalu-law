@@ -1,0 +1,6 @@
+12
+Licences subject to any law for specific regulation of profession, etc.
+The provisions of this Act shall be additional to the provisions of any other law
+which may be in force upon the coming into operation of this Act, or may thereafter
+come into force, for the specific regulation or control of any profession, trade,
+calling or act in respect of which any licence is hereunder required to be taken out.
