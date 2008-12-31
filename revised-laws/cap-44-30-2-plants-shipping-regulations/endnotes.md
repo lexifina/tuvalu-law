@@ -1,0 +1,3 @@
+ENDNOTES
+
+1 Rev. 1952, p. 675
