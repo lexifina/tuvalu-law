@@ -1,0 +1,20 @@
+SCHEDULE 2
+MAP OF THE FUNAFUTI CONSERVATION AREA
+
+FlJALIJiEKE
+AFlJALIIW r.)
+Funafuti
+lagoon
+KEY:
+0
+REEF SHELF
+.
+'
+I
+CONSERVATION AREA
+iJOiJNtiARV
+5
+kilometres
+Funafuti Conservation Area Order
+
+
