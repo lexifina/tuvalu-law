@@ -1,0 +1,16 @@
+148 Loading of goods other than cargo or stores
+Notwithstanding anything to the contrary in the customs laws, and subject to any
+regulations made under this Act, the proper officer may permit the loading of
+passengers’ baggage, and also permit any person to take on board any aircraft or
+ship any goods for sale or delivery to the passengers, officers, or crew of such
+aircraft or ship, or for such other purposes as the proper officer shall allow, under
+such conditions as he may either generally or in any particular case direct; but if any
+goods, not being part of the cargo or authorised stores of any aircraft or ship, shall
+be taken on board any aircraft or ship, which is about to proceed to any place outside
+Tuvalu, or which has any goods remaining on board thereof from a voyage from a
+place outside Tuvalu, or if any attempt shall be made to put any such goods on board
+any such aircraft or ship without permission of or contrary to any conditions directed
+as aforesaid by the proper officer, or otherwise contrary to the customs laws, the
+same shall be forfeited.
+PART VI - DEPARTURE AND CLEARANCE OF AIRCRAFT
+AND SHIPS

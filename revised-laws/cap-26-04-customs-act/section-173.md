@@ -1,0 +1,14 @@
+173 Master to keep cargo books
+The master of any coasting aircraft or ship licensed under section 166 shall keep or
+cause to be kept a cargo book stating the name of the aircraft or ship, the master and
+the port to which the aircraft or ship belongs, and the port or place to which it is
+bound on each flight or voyage, and unless the Customs Officer otherwise directs,
+shall at every port or place of loading enter in such book the name of such port or
+place, an account of all goods there taken on board such aircraft or ship, stating the
+descriptions of the packages, and the quantities and descriptions of any goods
+stowed loose and the names of the respective consignors and consignees, and shall at
+every port or place of discharge of such goods note the respective days on which the
+same or any of them are delivered out of such aircraft or ship, and the respective
+time of departure from every port or place of loading and of arrival at every port or
+place of discharge.
+

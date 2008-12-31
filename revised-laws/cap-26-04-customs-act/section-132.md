@@ -1,0 +1,6 @@
+132 Restriction on exportation of certain goods
+No person shall export or attempt to export any warehoused goods, or goods liable
+to duties of customs transferred from an importing aircraft or ship, or goods entitled
+to drawback on exportation (not being wines, spirits, tobacco, cigars, cigarillos, or
+cigarettes), nor shall enter or attempt to enter any such goods for exportation in any
+ship of less burden than 35 tons, unless the Customs Officer shall otherwise allow.

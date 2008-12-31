@@ -1,0 +1,8 @@
+149 Clearance of aircraft and ships
+No aircraft or ship shall depart from any port or place in Tuvalu to any port or place
+outside Tuvalu, either direct or via another port or place in Tuvalu, until the master
+or his agent has satisfied the proper officer that all the provisions of the customs
+laws have been fulfilled, whereupon unless he has decided to withhold clearance in
+accordance with any other provision of law, such officer shall deliver to the master
+or his agent a clearance in the prescribed form and such clearance shall be the
+authority for the departure of such aircraft or ship as aforesaid.

@@ -1,0 +1,5 @@
+68
+Master to deliver previous clearance
+The master of every aircraft or ship or his agent shall, if required, deliver to the
+Customs Officer at the time of making report the clearance of such aircraft or ship, if
+any, from the port or ports from which such aircraft or ship shall have arrived.

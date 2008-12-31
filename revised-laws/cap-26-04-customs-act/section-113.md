@@ -1,0 +1,6 @@
+113 Customs Officer may remove goods warehoused in a Government
+warehouse
+Notwithstanding anything hereinbefore contained, the Customs Officer may, if in his
+discretion he decides that such action is advisable, remove goods at the cost of
+Government from one Government warehouse to another in any manner he may
+deem reasonable.

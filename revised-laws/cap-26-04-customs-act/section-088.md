@@ -1,0 +1,13 @@
+88
+Aircraft or ship may be detained until goods landed
+Whenever any goods remain on board any importing aircraft or ship beyond the
+period of 10 days after the arrival of such aircraft or ship, or beyond such further
+period as the proper officer may allow, such aircraft or ship may be detained by the
+proper officer until all expenses of watching or guarding such goods beyond such 10
+days, or such further time, if any, allowed as aforesaid, and of removing the goods
+or any of them to the Queen’s warehouse, in case the officers shall so remove them,
+be paid; and like charge may be made in respect of any derelict or other aircraft or
+ship coming, driven, or brought into Tuvalu under legal process, by stress of
+weather, or for safety, when it is necessary to station any officer in charge, either on
+board thereof or otherwise, for the protection of the revenue, so long as the officer
+shall so remain.

@@ -1,0 +1,7 @@
+78
+Goods not entered after declaration
+If the importer, having made a declaration in accordance with section 76, fails to
+make entry as therein provided, or if the proper officer is not satisfied as aforesaid
+(in which case any entry which shall have been made shall be ipso facto void), the
+proper officer shall cause the goods referred to in such declaration to be deposited in
+a Queen’s warehouse and dealt with as provided in section 83.

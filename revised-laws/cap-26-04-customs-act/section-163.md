@@ -1,0 +1,9 @@
+163 Definitions
+Except as provided in section 164, all trade by sea or by air from one part of Tuvalu
+to any other part thereof shall be deemed to be coasting trade, and all aircraft or
+ships while employed therein shall be deemed to be coasting aircraft and coasting
+ships, and if any doubt shall at any time arise as to what, or to or from what parts of
+Tuvalu, shall be deemed a passage by sea the Minister may determine and direct in
+what cases the trade by water from one port or place in Tuvalu to another of the
+same shall or shall not be deemed a trade by sea within the meaning of the customs
+laws.

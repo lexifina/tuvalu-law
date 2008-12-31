@@ -1,0 +1,7 @@
+94
+Warehouse keeper, etc., to provide facilities
+The owner or occupier of any private warehouse or customs area or transit shed shall
+provide such office, sanitary and lavatory accommodation and weights, scales,
+measures and other facilities for examining and taking an account of goods and for
+securing the same as the Customs Officer may require.
+

@@ -1,0 +1,7 @@
+184 Coasting aircraft or ship and goods may be entered outwards in certain
+cases
+The Customs Officer, subject to such conditions as he may require to be observed,
+may permit the master of any aircraft or ship bringing any goods coastwise to an
+approved port to enter such aircraft or ships and goods or any of them outwards for
+exportation without first discharging the same.
+PART VIII - IMPORTATION AND EXPORTATION BY POST

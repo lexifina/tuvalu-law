@@ -1,0 +1,5 @@
+85
+Goods deposited in a Queen’s warehouse may be examined
+The Customs Officer may cause any goods which under the provisions of this Act
+are required to be removed to a Queen’s warehouse to be opened for examination by
+any officer, as often as may be required, at the expense of the owner of such goods.

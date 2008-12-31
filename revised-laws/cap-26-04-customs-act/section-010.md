@@ -1,0 +1,16 @@
+10
+Effect of obligation to pay duty
+(1)
+Where by entry, bond, removal of goods or otherwise, any obligation has been
+incurred for the payment of duties of customs such obligations shall be
+deemed to be an obligation to pay all duties of customs which may become
+legally payable, or which are made payable or recoverable under the customs
+laws, and to pay the same as the same become payable.
+(2)
+When any duty has been short levied or erroneously refunded, the person who
+should have paid the amount short levied, or to whom the refund has
+erroneously been made, shall pay the amount short levied or repay the amount
+erroneously refunded, on demand being made by the Customs Officer.
+(3)
+Without prejudice to any other provision of this Act any amount due by way
+of customs or excise duty may be recovered as a debt due to the Crown.

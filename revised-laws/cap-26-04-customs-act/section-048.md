@@ -1,0 +1,14 @@
+48
+Penalty for interfering with seal, etc., or failing to unload goods if
+required
+If any officer acting under the provisions of section 46 places any lock, mark or seal
+upon any goods or stores on board an aircraft or ship or upon any place or package
+in which the same may be, and such lock, mark or seal be wilfully opened, altered or
+broken before due delivery of such goods or stores, or within Tuvalu except with the
+authority of the proper officer, or if any such goods or stores be secretly conveyed
+away, or if any goods or stores, place or package after having been secured by the
+officer be opened within Tuvalu, except with the authority of the proper officer, or if
+any officer shall require any goods to be unloaded or removed for examination or for
+the security thereof and such goods are not unloaded and removed forthwith as
+required by the officer, the master of such aircraft or ship shall incur a penalty of
+$200.

@@ -1,0 +1,4 @@
+40
+Certification of debenture
+Every sum of money which shall be due upon any debenture shall be paid on the
+proper debenture certified by the Customs Officer.

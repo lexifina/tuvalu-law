@@ -1,0 +1,9 @@
+123 Rummage certificate
+The master of every ship shall, if required, obtain from the proper officer a
+certificate of rummage; and if he desires to obtain such certificate before the whole
+of the inward cargo of the ship has been discharged, he shall remove and stow the
+inward cargo remaining on board such ship in such manner as such officer shall
+direct in order to enable him to rummage the ship, and after the ship has been
+rummaged, shall stow the inward cargo remaining on board separately and keep it
+separated to the satisfaction of the proper officer from any coastwise or any outward
+cargo that may subsequently be put into such ship.

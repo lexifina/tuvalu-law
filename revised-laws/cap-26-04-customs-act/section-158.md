@@ -1,0 +1,7 @@
+158 Clearance to be produced to officer on demand
+Any officer may go on board any aircraft or ship within Tuvalu and demand the
+clearance of such aircraft or ship, and if the master fails to produce the same, or if
+the master of any aircraft or ship whatsoever which may be boarded as aforesaid by
+any officer fails to answer or does not truly answer such questions concerning the
+aircraft or ship, the cargo, stores, baggage, officers, crew, passengers and intended
+flight or voyage, as may be demanded by him, he shall incur a penalty of $200.

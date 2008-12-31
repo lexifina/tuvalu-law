@@ -1,0 +1,10 @@
+118 Delivery in special circumstances
+The Customs Officer may permit any goods to be taken out of any warehouse or
+customs area without payment of duty for such purpose and for such period as to
+
+
+him may appear expedient and in such quantities, and under such regulations and
+restrictions, and with such security by bond for the due return thereof, or the
+payment of the duties due thereon, as he may direct or require; and if any such
+goods are dealt with in any way contrary to the terms of such permission or to such
+regulations or restrictions, the same shall be forfeited.

@@ -1,0 +1,8 @@
+172 Forfeiture of goods prohibited to be carried coastwise
+If any person puts on board any coasting aircraft or ship, or puts off, or puts into any
+vessel to be put on board any coasting aircraft or ship, or brings to any aerodrome,
+customs area, quay, wharf or any place whatever in Tuvalu for carriage coastwise, or
+carries coastwise any goods prohibited to be carried coastwise, or any goods the
+carriage coastwise of which is restricted, contrary to such restriction, or attempts to
+perform, or is knowingly concerned in the performance of any of the aforesaid acts,
+he shall incur a penalty of $400, and all such goods shall be forfeited.

@@ -1,0 +1,13 @@
+230 Remission of duty on goods lost, destroyed or abandoned
+If any goods are lost or destroyed by unavoidable accident before the same have
+been delivered out of the care of any officer, either on board an aircraft, or ship, or
+
+
+in removing, loading, unloading, or receiving into a customs area or warehouse, or
+in the customs area or warehouse, or in course of delivery therefrom, the Customs
+Officer, if satisfied that such goods have not been and will not be consumed in
+Tuvalu, may remit or return the duties due or paid thereon, and any goods which
+may be abandoned by the owner thereof as not worth the duty while in the charge of
+any officer may be destroyed or otherwise disposed of as the Customs Officer shall
+direct at the cost and charges of such owner, and the Customs Officer may
+thereupon remit or return the duties due or paid thereon.

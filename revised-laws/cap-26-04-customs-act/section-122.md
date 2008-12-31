@@ -1,0 +1,8 @@
+122 Entry of ships outwards
+The master of any ship in which any goods are to be exported, or his agent, shall if
+required, before any goods be taken on board, deliver to the proper officer at the port
+at which such ship shall have first arrived an entry outwards of such ship, verified by
+his signature, in the prescribed form, and containing the several particulars indicated
+in or required thereby, and in such entry outwards the master or his agent shall
+declare that no imported goods are left on board such ship other than such goods and
+stores as shall be specified in the entry outwards.

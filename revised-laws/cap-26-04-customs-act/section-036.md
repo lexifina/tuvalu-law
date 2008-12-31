@@ -1,0 +1,11 @@
+36
+Saving as to goods in transhipment and stores
+Goods imported for transhipment to any place outside Tuvalu, or as the bona fide
+stores of any aircraft or ship, shall not be deemed to be goods prohibited or restricted
+to be imported or exported unless such goods are expressly prohibited or restricted
+to be imported for such transhipment, or as aircraft’s or ship’s stores, under the
+provisions of the customs laws or any other Act prohibiting or restricting the
+importation or exportation of goods:
+Provided that any goods imported as aforesaid shall be duly re-exported within such
+time as the Customs Officer shall allow.
+

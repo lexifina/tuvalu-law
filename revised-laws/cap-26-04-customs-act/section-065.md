@@ -1,0 +1,6 @@
+65
+What is cargo
+No goods may be imported as aircraft’s or ship’s stores except such as are required
+for consumption or use by or for the aircraft or ship, its officers, crew and
+passengers, and any goods not so required (other than the bona fide baggage of
+passengers) shall for all purposes be deemed to be the cargo of such aircraft or ship.

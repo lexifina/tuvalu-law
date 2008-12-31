@@ -1,0 +1,5 @@
+239 Power of arrest
+In addition to any other power of arrest or detention conferred by the customs laws,
+any officer may arrest and detain any person whom he finds committing an offence,
+or is suspected on reasonable grounds of having committed an offence against the
+customs laws, and take him before a magistrate to be dealt with according to law.

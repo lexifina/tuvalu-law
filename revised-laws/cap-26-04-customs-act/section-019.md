@@ -1,0 +1,8 @@
+19
+Duties, etc., to be proportionate to quantity or value
+All duties, rates, charges and drawbacks imposed and allowed according to any
+specified quantity, or any specified value, or any particular description or package,
+shall be deemed to apply in the same proportion to any greater or less quantity or
+value, or any other description of package, and shall be paid and received in any
+currency being legal tender in Tuvalu.
+

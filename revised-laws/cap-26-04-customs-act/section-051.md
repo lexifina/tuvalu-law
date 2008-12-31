@@ -1,0 +1,6 @@
+51
+Special authority may be required before search
+Before any person is searched he may require to be taken with all reasonable
+despatch before a magistrate, or the Customs Officer, or other superior officer, who
+shall, if he sees no reasonable cause for search, discharge such person, but if
+otherwise, direct that he be searched.

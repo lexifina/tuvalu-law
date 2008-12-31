@@ -1,0 +1,6 @@
+231 Drawback on goods lost
+Where it is proved to the satisfaction of the Customs Officer that any goods after
+being duly put on board an aircraft or ship for exportation or use as stores have,
+either before or after exportation, been destroyed by accident on board such aircraft
+or ship, any drawback or allowance payable on the goods shall be payable in the
+same manner as if the goods had been actually exported or used as stores.

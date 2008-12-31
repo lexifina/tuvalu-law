@@ -1,0 +1,5 @@
+126 Delivery of licence after unloading or loading
+When unloading and loading at a sufferance wharf has been completed the master or
+his agent before the aircraft or ship shall depart therefrom shall enter on the licence
+particulars of the cargo so unloaded or loaded and after signing such account shall
+deliver the licence to the proper officer.

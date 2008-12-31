@@ -1,0 +1,8 @@
+235 Witnessing of signature
+Where any document or declaration is required by the customs laws to be signed in
+the presence of the Customs Officer, or any particular officer, if such document or
+declaration is signed in the presence of a witness whose signature is known to and
+who is approved by the Customs Officer or the officer who receives the same, then
+in such case such document or declaration shall be as valid as if it had been signed
+in the presence of the Customs Officer or the officer in whose presence it is required
+to be signed.

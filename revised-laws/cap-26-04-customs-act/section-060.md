@@ -1,0 +1,5 @@
+60
+Steamship to report certain goods before breaking bulk
+The master of a steamship shall make a report of the stores of such ship, and of any
+packages or parcels for which no bill of lading has been issued, before bulk be
+broken unless the Customs Officer shall otherwise allow.

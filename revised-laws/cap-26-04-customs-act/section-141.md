@@ -1,0 +1,4 @@
+141 Master may be required to sign for goods
+The master of an exporting aircraft or ship shall, if required by the proper officer,
+give on the relative shipping bill or other appropriate document an
+acknowledgement of the receipt on board of the goods referred to therein.

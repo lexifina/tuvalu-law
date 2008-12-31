@@ -1,0 +1,12 @@
+176 Minister may impose special conditions respecting coasting trade
+Notwithstanding any other provisions contained in this Act the Minister may by
+notice require the owners of goods which they intend to ship coastwise to furnish to
+the Customs Officer prior to shipment an account of such goods in such manner as
+may be specified in the said notice and to require the masters or agents of all or any
+coasting aircraft or ships to deliver to the Customs Officer, prior to the departure
+from any port or place of such aircraft or ships, an account of all cargo and stores
+taken on board in such manner as may be specified in the said notice; and if any
+owner as aforesaid fails to furnish such information he shall incur a penalty of treble
+the duty paid value of the goods or $200 at the election of the Customs Officer and
+if any coasting aircraft or ship departs contrary to the provisions of any such notice
+as aforesaid the master and owner shall each incur a penalty of $100.

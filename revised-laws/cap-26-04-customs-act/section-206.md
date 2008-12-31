@@ -1,0 +1,7 @@
+206 Officer may moor or park patrol craft or carriage
+The officer in charge of any aircraft, ship or carriage employed for the prevention of
+smuggling, may take such aircraft, ship or carriage to such place as he shall deem
+most convenient for that purpose, and keep any such aircraft, ship or carriage at such
+place and for such time as he shall deem necessary and proper; and such officer shall
+not be liable to any criminal or civil proceedings for so doing.
+PART XI - PENALTIES AND GENERAL PROVISIONS

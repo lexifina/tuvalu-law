@@ -1,0 +1,4 @@
+223 Form of document
+Every document submitted to the Customs Officer or his officers for the purposes of
+the customs laws shall be in such form as may be prescribed, if any, and shall
+contain the particulars required by such form or indicated therein.
