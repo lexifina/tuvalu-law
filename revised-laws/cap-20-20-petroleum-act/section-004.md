@@ -1,0 +1,20 @@
+4
+Removal of petroleum after landing
+(1)
+All petroleum imported shall, on being landed, be removed immediately by
+the importer from the wharf and shall be stored in a warehouse or licensed
+building:
+Provided however that nothing in this section shall apply to —
+(a)
+petroleum landed for immediate transit from the port of arrival to other
+places in Tuvalu;
+(b)
+petroleum which is immediately upon landing transferred to another
+vessel; or
+(c)
+any ordinary petroleum which the Customs Officer has exempted in
+writing from the provisions of this section during the period specified
+by him in such exemption.
+(2)
+Any person contravening any of the provisions of this section shall be liable
+to a fine of $200.
