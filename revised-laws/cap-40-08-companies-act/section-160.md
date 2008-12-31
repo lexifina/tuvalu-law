@@ -1,0 +1,20 @@
+160 Quorum
+(1)
+Unless the Articles of a company otherwise provide and subject to subsection
+(2), two or more persons present at a meeting constitute a quorum.
+(2)
+Where a company has —
+(a)
+only one shareholder; or
+(b)
+only one shareholder of any class of shares,
+he constitutes a quorum at any meeting or, as the case may be, at any meeting
+of shareholders of that class of shares.
+(3)
+If a quorum is present at the opening of a meeting, the persons present may,
+unless the Articles otherwise provide, proceed with the business of the
+meeting notwithstanding that a quorum is not present throughout the meeting.
+(4) If a quorum is not present at the opening of a meeting, the persons present
+may adjourn the meeting to a fixed time and place but may not transact any
+other business.
+DIVISION 5 - ANNUAL RETURNS
