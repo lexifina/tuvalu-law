@@ -1,0 +1,18 @@
+13
+Cancellation and suspension of certificates
+(1)
+A licensing officer may, if, after due enquiry, he is satisfied that the holder of
+any certificate issued under section 7 is unfit to discharge his duties, cancel,
+suspend or lower the grade of such certificate, as he may think fit.
+(2)
+Any licensing officer exercising these powers shall report the result of his
+decision to the Minister and no new certificate of any grade shall be granted
+or certificate restored without the approval of the Minister.
+(3)
+Any person aggrieved by any decision of a licensing officer may appeal
+against such decision to the Minister, who may, if he thinks fit order a further
+enquiry with a view to restoring the certificate cancelled, suspended or
+lowered in grade.
+(4)
+For the purpose of such enquiry the licensing officer or the Minister shall
+have the powers of a magistrate.
