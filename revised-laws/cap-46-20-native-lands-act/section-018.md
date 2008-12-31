@@ -1,0 +1,15 @@
+18
+Native leases
+(1)
+The court may approve or disallow all native leases as provided for in Part VI.
+(2)
+The court may order the payment of rent or of damages for failure to perform
+any legal undertaking provided for in native leases and may, if necessary,
+enforce such order by seizure and sale of the goods of the party concerned to
+the amount fixed by the order, which may not, however, exceed the sum of
+$100.
+(3)
+The court may, on the application of a lessor of a native lease and on proof
+that the lessee has committed a breach of any of the covenants of the lease
+whether expressed or implied, make an order of possession in favour of the
+lessor on such terms as it may deem just.

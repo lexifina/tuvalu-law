@@ -1,0 +1,5 @@
+47
+Payment for boundary marks
+Where boundary marks or other survey marks are established by a surveyor on land
+at the request of any person the cost of so establishing those marks shall be
+recoverable by the Lands Officer from that person in any court.

@@ -1,0 +1,6 @@
+53
+Penalty for fraudulent alteration, etc.
+Whosoever shall fraudulently alter, add to, erase, deface or destroy or permit to be
+altered, added to, erased, defaced or destroyed any register or any entry therein or
+any registered instrument shall be liable to a fine of $200 and to imprisonment for 1
+year.

@@ -1,0 +1,14 @@
+32
+Approval of native leases
+(1)
+Any native desiring to obtain a native lease shall submit the proposed lease to
+the court of the island in which the land the subject of the native lease is
+situate.
+(2)
+On being satisfied that the land to be leased is the property of the lessor and
+that the terms and conditions of the lease are fair both to the lessor and the
+lessee and that if the lease takes effect there will be sufficient land left to the
+lessor to support himself and his family, the court shall approve the lease and
+thereupon the president shall cause the registrar to enter a copy of the lease in
+the court register of native leases and to make an endorsement upon the lease
+to the effect that it has been approved and registered.
