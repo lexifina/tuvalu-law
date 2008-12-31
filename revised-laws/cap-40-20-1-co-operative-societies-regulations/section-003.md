@@ -1,0 +1,5 @@
+3
+Original entries
+
+All original entries in the Register of Societies shall be made by, or under the
+direction of, the Registrar and shall be signed by him.

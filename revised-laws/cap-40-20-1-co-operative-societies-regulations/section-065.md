@@ -1,0 +1,7 @@
+65
+Proceedings before the Registrar
+Where, in pursuance of section 52(2)(a), the Registrar exercises the power of
+deciding a dispute himself, the proceedings before him in relation thereto shall, as
+nearly as possible, be conducted in the same way as proceedings before a court of
+law and the provisions of regulation 61 shall apply mutatis mutandis to such
+proceedings.

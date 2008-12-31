@@ -1,0 +1,5 @@
+35
+Failure to attend Meetings of Committee
+Any member of the committee who, without due excuse approved by the committee,
+fails to attend at 3 consecutive meetings of the committee, shall be deemed to have
+vacated his office which shall thereupon be filled as provided by regulation 31.

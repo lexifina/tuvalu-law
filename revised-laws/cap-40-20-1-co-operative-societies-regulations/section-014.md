@@ -1,0 +1,7 @@
+14
+
+If a member acts in contravention of the regulations or by-laws or acts in any way
+detrimental to the interests of the registered society, such member may be expelled
+by a vote of two-thirds of the members present at a general meeting upon a charge
+communicated to him in writing by the committee not less than l week before the
+meeting. Such expulsion shall, however, be without prejudice to section 31(1).
