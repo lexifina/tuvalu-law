@@ -1,0 +1,11 @@
+35
+Labels on medicines imported
+(1)
+All medicines imported shall state on the label affixed to the container the
+percentage of proof spirit, if any, which the medicine contains.
+(2)
+In the case of a medicine containing a poison as one of the ingredients, such
+label shall state the proportion which the poison contained in the preparation
+bears to the total contents; and in the case of such proportion being stated as a
+percentage, the statement shall indicate whether the percentage is weight in
+weight, weight in volume or volume in volume.

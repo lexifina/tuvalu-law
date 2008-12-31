@@ -1,0 +1,9 @@
+48
+Application of Customs Act
+Articles the importation of which is prohibited by this Act and, to the extent to
+which their importation is prohibited, articles the importation of which is restricted
+by this Act, shall be deemed to be goods the importation of which is prohibited
+under the Customs Act; and subject to the provisions of this Act, the said Act and
+any Act amending the same shall apply to such articles.
+
+

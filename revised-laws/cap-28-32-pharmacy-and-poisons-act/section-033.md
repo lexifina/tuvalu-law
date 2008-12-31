@@ -1,0 +1,4 @@
+33
+Sale by wholesale of medicines or drugs
+No person shall sell any drug or medicine by wholesale to any person who does not
+possess a licence for the sale by retail of such drug or medicine.

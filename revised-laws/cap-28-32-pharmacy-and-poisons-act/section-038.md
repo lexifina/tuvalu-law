@@ -1,0 +1,4 @@
+38
+Pharmacists to be authorised sellers of poisons
+For the purposes of this Act all registered pharmacists shall be authorised sellers of
+poisons and may, subject to the provisions of this Act, sell and deal in poisons.
