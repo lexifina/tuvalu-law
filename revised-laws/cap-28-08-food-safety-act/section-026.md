@@ -1,0 +1,15 @@
+26
+Inspection frequency
+(1)
+High risk food business premises, including but not limited to restaurants,
+bakeries, caterers, and fast food operations shall be inspected at least once
+every 3 months. Medium and low risk food business premises shall be
+inspected at least once every 6 months.
+(2)
+Upon inspection, any premises where corrective action is prescribed on the
+inspection report shall be re-inspected as frequently as identified appropriate
+and necessary for public health purposes by the food inspector until the
+corrective action is taken.
+Food Safety Act
+
+

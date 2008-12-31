@@ -1,0 +1,6 @@
+37
+Magistrates’ Courts to have jurisdiction
+Any Magistrates’ Court shall have jurisdiction to hear, try and determine any
+criminal proceeding arising in or from a charge made before such court that any
+person has committed, or is suspected of committing, within the jurisdiction of such
+court any offence under this Act.
