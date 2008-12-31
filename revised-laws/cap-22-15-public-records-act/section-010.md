@@ -1,0 +1,10 @@
+10
+Return of public records in Government office
+Where the administrative head of the Government office by which any public record
+was deposited in the Archives, or the administrative head of the successor of that
+Government office, satisfies the Archivist that such record is required for use in that
+Government office, the Archivist shall return such record to the custody of that
+Government office for such period as may be agreed upon between the Archivist
+and the administrative head, and subject to such conditions as the Archivist may
+prescribe to ensure the safe custody and preservation of that public record during the
+time it is kept in that Government office.
