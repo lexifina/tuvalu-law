@@ -1,0 +1,27 @@
+4
+Preliminary investigation
+(1)
+Whenever it appears to the Minister that land in any locality is likely to be
+needed for any public purpose it shall be lawful for any person either
+generally or specially authorised by the Minister in his behalf and for his
+servants and workmen to do all or any of the following things —
+(a)
+to enter upon and survey and take levels of any land in such locality;
+(b)
+to dig or bore under the subsoil;
+(c)
+to do all other acts necessary to ascertain whether the land is adapted
+for such purpose;
+(d)
+to clear, set out and mark the boundaries of the land proposed to be
+taken and the intended line of the work, if any, proposed to be made
+thereon:
+Provided that no person shall enter into any building or upon any enclosed
+land attached to a dwelling-house (except with the consent of the occupier
+thereof) without previously giving such occupier at least 7 days notice of his
+intention to do so.
+(2)
+As soon as conveniently may be after any entry made under this section the
+person so authorised as aforesaid shall pay for all damage done, and in case of
+dispute as to the amount to be paid either such person or the person claiming
+compensation may refer such dispute to the High Court.

@@ -1,0 +1,11 @@
+15
+Government exonerated upon payment
+The payment to any person to whom any consideration or compensation shall be
+paid or the payment into court of any compensation upon a decision of the High
+Court shall effectually discharge the Government from seeing to the application or
+being answerable for the misapplication thereof:
+Provided that where any person is in possession in virtue of any estate less than an
+estate of inheritance or where any person is in possession in any fiduciary or
+representative character, the Government may pay such consideration or
+compensation to such persons and in such proportions and instalments and after such
+notices as the High Court may direct.
