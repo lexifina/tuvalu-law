@@ -1,0 +1,7 @@
+10
+Entry in Register of Assignments
+Subject to the provisions of this Act, where a person becomes entitled by assignment
+or other mode of transfer to the privileges and rights conferred on a registered
+proprietor by this Act, the Registrar shall, on application being made in the
+prescribed manner and on proof of title to his satisfaction cause such person to be
+entered in the Register as subsequent registered proprietor of the trade mark.

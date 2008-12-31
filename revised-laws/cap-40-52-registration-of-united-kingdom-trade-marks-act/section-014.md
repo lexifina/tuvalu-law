@@ -1,0 +1,8 @@
+14
+A Register of Trade Marks to be kept and to be open to inspection
+The Registrar shall keep in his office a book, to be called the Register of Trade
+Marks, in which he shall register the particulars to be kept and of any documents
+filed showing the number, nature and date thereof and the name of the registered
+proprietor or parties thereto; and such Register and all documents relating to entries
+therein which may have been duly filed, shall be open to the inspection of any
+person during office hours on payment of the prescribed fee.
