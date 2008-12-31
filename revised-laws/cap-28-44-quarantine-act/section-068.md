@@ -1,0 +1,5 @@
+68
+Pilot to incur penalty on wrongly conducting vessel
+Any pilot who shall, unless compelled by stress of weather or other reasonable
+cause, conduct a vessel subject to quarantine into any place other than the proper
+place for a vessel so subject, shall be liable on summary conviction to a fine of $100.

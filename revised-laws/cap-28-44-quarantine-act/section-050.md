@@ -1,0 +1,6 @@
+50
+Liability for cost of disinfecting goods
+The master, owner or agent of any vessel ordered into quarantine or ordered to be
+cleansed, fumigated, disinfected or treated, shall pay all cost of removal of cargo or
+goods from the vessel and costs incurred in the cleansing, fumigation, disinfection or
+treatment of the vessel or of any goods or things taken from the vessel.

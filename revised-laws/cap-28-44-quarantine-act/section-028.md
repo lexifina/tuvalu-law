@@ -1,0 +1,9 @@
+28
+Other persons prohibited from quitting vessel
+(1)
+No person, other than a quarantine officer, who is on board a vessel subject to
+quarantine shall, unless authorised by a quarantine officer to do so, quit the
+vessel.
+(2)
+Any person guilty of a breach of this section shall be liable on summary
+conviction to a fine of $200.

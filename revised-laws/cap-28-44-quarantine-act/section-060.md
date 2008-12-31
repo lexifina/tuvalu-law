@@ -1,0 +1,4 @@
+60
+Seizure of forfeited goods, etc.
+Any officer or officer of customs may seize any goods subject to quarantine which
+are found outside a quarantine station and may convey them to a quarantine station.

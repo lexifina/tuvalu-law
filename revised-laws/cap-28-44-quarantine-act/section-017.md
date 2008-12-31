@@ -1,0 +1,13 @@
+17
+Display of quarantine signal
+(1)
+The master of every vessel subject to quarantine shall —
+(a)
+display the quarantine signal on his vessel before she comes within 1
+league of any port;
+(b)
+keep the quarantine signal displayed on his vessel while entering or
+being in any port or quarantine station.
+(2)
+Any person failing to comply with the requirements of this section shall be
+liable on summary conviction to a fine of $200.

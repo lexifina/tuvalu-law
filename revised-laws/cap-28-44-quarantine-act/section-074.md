@@ -1,0 +1,10 @@
+74
+Officers taking bribes
+Any person who —
+(a)
+accepts any bribe, recompense or reward for or on account of any
+neglect to perform or non-performance of his duty; or
+(b)
+makes any collusive agreement with any person to neglect or not to
+perform his duty,
+shall be liable on summary conviction to imprisonment for 3 years.

@@ -1,0 +1,13 @@
+71
+Offences as to documents
+Whoever —
+(a)
+forges any document under this Act or any official copy thereof or the
+signature of any officer performing any duty under this Act; or
+(b)
+utters or puts off knowing it to be forged any document purporting to be
+a document issued under this Act; or
+(c)
+fraudulently lends any certificate or document issued under this Act to
+any other person or allows it to be used by any other person,
+shall be liable on summary conviction to imprisonment for 3 years.

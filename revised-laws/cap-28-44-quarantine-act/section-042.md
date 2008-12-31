@@ -1,0 +1,9 @@
+42
+Cleansing and disinfecting vessel
+(1)
+A quarantine officer may order any vessel in quarantine to be cleansed and
+disinfected in such manner as he directs and the master of the vessel shall
+cause her to be cleansed and disinfected accordingly.
+(2)
+Any person failing to comply with the requirements of this section shall be
+liable on summary conviction to a fine of $200.

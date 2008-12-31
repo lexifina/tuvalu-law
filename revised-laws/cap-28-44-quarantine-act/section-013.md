@@ -1,0 +1,17 @@
+13
+Vessels subject to quarantine
+The following vessels shall be subject to quarantine —
+(a)
+every overseas vessel until pratique has been granted or until she has
+been released from quarantine;
+
+
+
+(b)
+every vessel, whether an island vessel or an overseas vessel, on board
+which any quarantinable disease or disease which there is reason to
+believe or suspect to be a quarantinable disease has broken out or been
+discovered, notwithstanding that pratique has been granted or that she
+has been released from quarantine; and
+(c)
+every vessel which is ordered into quarantine by a quarantine officer.

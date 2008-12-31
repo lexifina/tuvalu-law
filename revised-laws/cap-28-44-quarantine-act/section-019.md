@@ -1,0 +1,4 @@
+19
+Signal
+The quarantine signal shall be as prescribed and shall be displayed in the prescribed
+manner.
