@@ -1,0 +1,5 @@
+9
+Inspection, etc., of unoccupied land
+A sanitary inspector together with his assistants may enter upon any unoccupied or
+apparently unoccupied lands for the purpose of inspecting and cleaning the same;
+and the owner of such lands shall be liable for any expenses thereby incurred.

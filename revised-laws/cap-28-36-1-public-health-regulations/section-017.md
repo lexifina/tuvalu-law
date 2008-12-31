@@ -1,0 +1,6 @@
+17
+Mineral waters and ice-cream
+Only boiled or efficiently filtered water shall be used in operations connected with
+the manufacture and bottling of aerated waters and the making of ice cream offered
+for sale; and any person failing to comply with the provisions of this regulation shall
+be deemed guilty of a contravention of these Regulations.

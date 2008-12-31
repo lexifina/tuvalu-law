@@ -1,0 +1,7 @@
+22
+Isolation
+A sanitary inspector shall have power to order the isolation or removal to hospital of
+persons suffering or suspected to be suffering from an infectious disease, and no
+person so isolated or removed to hospital shall leave or be taken from the place
+where he has been isolated or leave the hospital or be taken from it unless so ordered
+by a sanitary inspector.

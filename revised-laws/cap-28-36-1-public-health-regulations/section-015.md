@@ -1,0 +1,15 @@
+15
+Liability
+(1)
+For any offence in contravention of any of regulations 2, 3, 4, 5, 6, 7,12 and
+14 the person primarily liable shall be the occupier of the house, building,
+premises or lands or the person in command of, or in charge of the boat or
+vessel upon which or in respect of which such offence was committed; and if
+there be no such occupier or person in charge, the owner of the said house,
+building, premises, land, boat or vessel as the case may be shall become liable
+in respect of such offence.
+(2)
+The liability imposed as aforesaid upon any occupier, person in charge or
+owner as aforesaid shall be in addition to the liability of any other person who
+aids or abets any contravention of the provisions of the regulations mentioned
+in paragraph (1).

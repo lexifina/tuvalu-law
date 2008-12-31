@@ -1,0 +1,5 @@
+27
+Obstruction of officer
+If any person obstructs any sanitary inspector acting under these Regulations in the
+execution of his duty or any assistant of any such sanitary inspector he shall be
+deemed guilty of a contravention of these Regulations.
