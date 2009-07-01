@@ -1,0 +1,30 @@
+28
+Recycling of wastes
+(1)
+Designated waste management operators shall promote the recycling of
+wastes and for this purpose rules, operating procedures, guidelines, codes of
+practice, signs and directions may be made, displayed or given in accordance
+with section 25.
+(2)
+Persons or companies engaged in commercial activities associated with the
+recycling of wastes shall:
+(a)
+comply with all requirements imposed under this section;
+(b)
+ensure that no aspect of their activities gives rise to a breach of
+Tuvalu’s international obligations associated with the movement and
+management of wastes; and
+(c)
+observe internationally accepted practices in relation to their waste
+related activities.
+(3)
+For the purposes of achieving compliance with subsection (2), Regulations
+made under this Act may require that persons or companies engaged in
+commercial activities associated with the recycling of wastes be registered or
+licensed, and such requirements may be administered by the Solid Wastes
+Agency.
+Section 29
+Waste Operations and Services Act
+
+Act No.1 of 2009
+
