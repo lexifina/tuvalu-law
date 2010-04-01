@@ -1,0 +1,11 @@
+Licences Act Amendment Order
+CAP.56 Order 1
+
+
+LN No. 2 of 2010
+
+
+
+LN No. 2 of 2010
+MADE UNDER SECTION 3(3) OF THE LICENCES ACT
+COMMENCEMENT [1ST APRIL 2010]
