@@ -1,0 +1,37 @@
+29
+Transfer of Shares
+(1)
+Subject to any limitations in the Memorandum or Articles, registered shares of
+a company incorporated under this Act may be transferred by a written
+instrument of transfer signed by the transferor and containing the name and
+address of the transferee.
+(2)
+In the absence of a written instrument of transfer mentioned in subsection (1),
+the directors may accept such evidence of a transfer of shares as they consider
+appropriate.
+(3)
+A company shall not be required to treat a transferee of a registered share in
+the company as a member until the transferee's name has been entered in the
+share register.
+(4)
+Subject to any limitation or provisions to the contrary in its Memorandum or
+Articles, a company incorporated under this Act must, on the application of
+the transferor or transferee of a registered share in the company, enter in its
+share register the name of the transferee of the share.
+(5)
+A transfer of registered shares of a deceased, incompetent or bankrupt
+member of a company incorporated under this Act made by his personal
+Section 30
+
+
+Act No. 10 of 2009
+
+representative, guardian or trustee, as the case may be, or a transfer of
+registered shares owned by a person as a result of a transfer from a member
+by operation of law, is of the same validity as if the personal representative,
+guardian, trustee or transferee had been the registered holder of the shares at
+the time of the execution of the instrument of transfer.
+(6)
+For the purposes of subsection (5), what amounts to incompetence on the part
+of a person is a matter to be determined by a court of law having jurisdiction
+to make the determination concerning the member.

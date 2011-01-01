@@ -1,0 +1,7 @@
+7
+No Personal Liability
+Without affecting the operation of any other provision of this Act, no member,
+director, officer, agent or liquidator of a company incorporated under this Act is
+liable for any debt, obligation or default of the company, unless specifically
+provided in this Act or in any other law for the time being in force in Tuvalu, and
+except in so far as he may be liable for his own conduct or acts.
