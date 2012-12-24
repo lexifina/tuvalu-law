@@ -1,0 +1,11 @@
+SCHEDULE 2 - ILLUSTRATIVE
+CHART
+
+
+LN No.12 of 2012
+
+SCHEDULE 2 - ILLUSTRATIVE CHART
+CHART ILLUSTRATING THE OUTER LIMITS OF THE EXCLUSIVE ECONOMIC
+ZONE OF TUVALU
+
+Note: This chart is provided as a general illustration of the line specified in Schedule 1
