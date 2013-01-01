@@ -1,0 +1,12 @@
+Native Lands (Amendment) Act 2016
+Section 1
+
+
+Act No.13 of 2016
+
+
+
+Act No.13 of 2016
+AN ACT TO AMEND THE PROVISIONS OF THE NATIVE LANDS ACT
+TO PROVIDE FOR UNJUST ENRICHMENT OF LANDOWNERS
+Commencement [1st January, 2013]
