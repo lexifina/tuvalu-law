@@ -1,0 +1,4 @@
+2
+Commencement
+
+This Act shall come into force on such date as the Minister by notice appoints.
