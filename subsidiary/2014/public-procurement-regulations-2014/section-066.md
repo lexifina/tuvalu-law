@@ -1,0 +1,17 @@
+66
+Debriefing of unsuccessful bidders
+(1)
+A procuring entity shall, upon request, communicate promptly to a bidder the
+reason for the rejection of its application to pre-qualify, or of its bid.
+(2)
+Any debriefing shall be provided in writing, within a reasonable period of
+time of the receipt of the request.
+(3)
+The debriefing shall state at which stage of the evaluation the bid was
+rejected, provide brief details of any material deviation, reservation or
+omission leading to rejection of the bid or state that a bid was substantially
+responsive, but failed to offer the lowest evaluated price or highest score, as
+required.
+(4)
+The debriefing shall not provide details of any other bids other than
+information that is publicly available from bid openings or published notices.
