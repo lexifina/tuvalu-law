@@ -1,0 +1,23 @@
+46
+Certificate of Clearance
+Before any certificate of clearance is granted to the master of any departing craft the
+master must:
+(a)
+deliver to the Customs an outward report, verified by declaration, as
+approved, and accompanied by such supporting documents as the
+Director may require; and
+(b)
+answer any questions asked by a Customs officer relating to the craft
+and its passengers, crew, cargo, stores and its intended voyage or
+journey; and
+(c)
+produce such other documents as may be required by a Customs officer
+relating to the craft and its passengers crew, cargo, stores and its
+intended voyage of journey; and
+(d)
+comply with all requirements in this or any other Act concerning the
+craft and its passengers, crew, cargo, stores, and its intended voyage or
+journey; and
+(e)
+pay or produce evidence of payment of all duties, taxes or other dues
+and fees that are payable in respect of the craft.

@@ -1,0 +1,10 @@
+92
+Assessment of Duty
+(1)
+An entry for goods made under this Act is deemed to be an assessment by the
+importer or licensee, as the case may be, as to the duty payable in respect of
+those goods.
+(2)
+If the Director has reasonable cause to suspect that duty is payable on goods
+by a person who has not made an entry in respect of the goods, the Director
+may assess the duty in accordance with Part 9 of this Act.

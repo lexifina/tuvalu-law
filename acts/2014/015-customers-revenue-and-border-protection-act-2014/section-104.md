@@ -1,0 +1,11 @@
+104 Director may Refund Duty Paid in Error
+(1)
+If the Director is satisfied that duty has been paid in error either of law or of
+fact, unless there is good reason not to, the Director is to refund the duty:
+(a)
+at any time within 5 years after it has been paid; or
+(b)
+at any time on an application made within 5 years after it has been paid.
+(2)
+This section extends and applies to duties paid in error before the
+commencement of this Act.

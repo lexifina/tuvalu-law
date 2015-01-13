@@ -1,0 +1,12 @@
+62
+Regulations relating to entry of goods for export
+Without limiting the power to make regulations under section 268, the Minister in
+consultation with the Director, may from to time make regulations—
+(a)
+exempting specified goods or goods of a specified class from the
+requirements of section 103(1), subject to such conditions as may be
+prescribed; and
+(b)
+prescribing goods or classes of goods that are to be deemed to have
+been entered under section 103(1) and the circumstances in which and
+the conditions subject to which those goods are to be so deemed.

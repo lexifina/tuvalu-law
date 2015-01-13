@@ -1,0 +1,3 @@
+224 Offences Punishable on Summary Conviction
+Except where this Act otherwise provides, every offence against this Act, or against
+any regulations made under this Act, is punishable on summary conviction.

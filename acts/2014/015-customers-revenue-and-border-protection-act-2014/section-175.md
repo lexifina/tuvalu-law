@@ -1,0 +1,22 @@
+175 Conditions Applying to Entry of Buildings
+Despite anything in this Act, every provision of this Act that confers on a Customs
+officer the power to enter any building, whether under the authority of a warrant or
+otherwise is subject to the following conditions:
+(a)
+reasonable notice of the intention to enter must be given except where it
+would frustrate the entry;
+Section 1
+Customs Revenue and Border Protection Act 2014
+
+Act No.15 of 2014
+
+
+(b)
+entry must be made at a time that is reasonable in the particular
+circumstances except where it would frustrate the purpose of entry;
+(c)
+identification must be produced on initial entry and if requested at any
+subsequent time;
+(d)
+the authority for the entry and the purpose of the entry must be clearly
+stated to the owner or occupier of the building, if they are present.

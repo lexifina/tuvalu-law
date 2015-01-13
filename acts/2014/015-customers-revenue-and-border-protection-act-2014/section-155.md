@@ -1,0 +1,3 @@
+155 Production of Goods
+A Customs officer may require the licensee of a Customs controlled area to produce
+to that officer, goods that are shown in any record as being within that area.
