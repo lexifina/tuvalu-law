@@ -1,0 +1,11 @@
+43
+Supervised practice
+Nothing in this Act prevents a person from engaging in the practice of pharmacy,
+provided such person functions:
+(a)
+under the direct supervision of a pharmacist or assistant pharmacist;
+(b)
+in the presence of the pharmacist or assistant pharmacist; and
+(c)
+in accordance with any other conditions that may be prescribed in the
+regulations.

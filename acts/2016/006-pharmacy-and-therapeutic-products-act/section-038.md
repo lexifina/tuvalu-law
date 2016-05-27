@@ -1,0 +1,17 @@
+38
+Prosecutions
+(1)
+Prosecutions for an offence under this Act may be brought:
+(a)
+by or on behalf of the Attorney General; or
+(b)
+by a member of the police; or
+(c)
+by an authorised officer; or
+(d)
+by a customs officer.
+(2)
+A person referred to in subsection (1)(b), (c) or (d), whether or not a law
+practitioner, may lay, institute, or conduct any charge, information, complaint
+or other proceedings arising under this Act, subject to any directions issued by
+the Attorney General.
