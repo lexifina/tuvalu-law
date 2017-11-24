@@ -1,0 +1,22 @@
+Tuvalu
+\._..
+MARINE POLLUTION (AMENDMENT) ACT 2017
+l
+Marine Pollution (Amendment) Act 2017
+Tuvalu
+MARINE POLLUTION (AMENDMENT) ACT 2017
+Act No.16 of 2017
+:
+.. 4
+..
+Sir [akoba ".faeia [taleli
+Governor General
+-Dated ~n.2:!/. November, 2017
+AN ACT TO AMEND·:'T_HE MARINE POLLUTION ACT 1992 [CAP.48.16] TO
+UPDATE THE ACT AND TO ENSURE THAT THERE IS COMPLIANCE WITH
+CURRENT MARINE POLLUTION RELATED CONVENTION, AND FOR
+RELATED PURPOSES
+ENACTED BY THE PARLIAMENT OF TUVALU
+Commencement [24 November 2017]
+Short Title
+This Act may be cited as the Marine Pollution (Amendment) Act 2017.
