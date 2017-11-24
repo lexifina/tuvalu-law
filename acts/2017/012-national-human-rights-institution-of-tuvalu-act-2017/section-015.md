@@ -1,0 +1,4 @@
+15
+Initiating inquiries
+If the Ombudsman becomes aware of widespread, systemic or entrenched situations
+or practices that violate human rights, the Ombudsman may initiate an inquiry.

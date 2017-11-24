@@ -1,0 +1,7 @@
+27
+Disclosure of certain matters not to be required
+Subject to section 28, any enactment or other law which authorises or requires the
+withholding of a document, or the refusal to answer any question, on the ground that
+the disclosure of the document or the answering of the question would be injurious
+to the public interest does not apply to an investigation, proceedings or inquiry under
+this Act.

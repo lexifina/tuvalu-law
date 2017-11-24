@@ -1,0 +1,4 @@
+40
+Exemption from fees
+The Ombudsman is exempted from paying fees for any court or tribunal
+proceedings.

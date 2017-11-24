@@ -1,0 +1,6 @@
+19
+Advisory groups and experts
+The Ombudsman may establish advisory groups or appoint an expert or a group of
+experts for the purpose of this Part pursuant to terms the Ombudsman considers
+appropriate.
+PART V- GENERAL POWERS
