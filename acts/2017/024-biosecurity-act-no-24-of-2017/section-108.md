@@ -1,0 +1,20 @@
+108 Transitional provisions
+(1)
+Permits equivalent to import permits issued under any provision of the
+repealed laws remain in force until they expire in accordance with their terms,
+or until revoked under this Act.
+(2)
+Any bond, agreement, instrument or arrangement to which the Government is
+a party subsisting immediately before the commencement of this Act and
+relating to the biosecurity functions of the Government continues to have
+effect after that date and is enforceable by or against the Government as if it
+had been entered into under the provisions of this Act.
+(3)
+Subject to subsection (4), any action, arbitration, proceeding or cause of
+action that relates to a biosecurity function of the Government and that
+immediately before the commencement of this Act is pending or existing by,
+against, or in favour of the Government, or to which the Government is a
+party, may be continued and enforced under the provisions of this Act.
+(4)
+A prosecution for an offence committed against a repealed law must be
+brought and continued under that law.

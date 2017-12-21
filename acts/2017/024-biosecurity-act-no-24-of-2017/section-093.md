@@ -1,0 +1,24 @@
+93
+Fraudulent use of official documents
+(1)
+A person to whom a permit or other document is issued under this Act
+commits and offence if he or she –
+(a)
+forges or unlawfully alters the document;
+(b)
+allows any other person to use or attempt to use the document for any
+purpose of this Act,
+(2)
+A person who, for the purposes of this Act, produces a document which is
+false or misleading, knowing it to be so and intending another person to rely
+on it, commits an offence.
+
+Biosecurity Act 2017
+
+Act No.24 of 2017
+
+
+(3)
+A person who uses or affixes an official stamp or seal required under this Act,
+without lawful authority and with intent to defraud or deceive, commits an
+offence.

@@ -1,0 +1,14 @@
+77
+Directions
+(1)
+The Minister may give directions in writing to the Secretary and to the
+Director concerning administrative action needed to implement this Act and
+to achieve the biosecurity functions of the Government.
+(2)
+The Secretary may give written directions to the Director concerning
+administrative action needed to implement this Act and to achieve the
+biosecurity functions of the Government.
+(3)
+The Director may give written directions to biosecurity officers as to the
+manner in which their functions are to be performed, consistent with this Act
+and the regulations.

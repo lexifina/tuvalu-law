@@ -1,0 +1,14 @@
+94
+Maximum penalties
+(1)
+An individual who commits an offence under a section of this Act listed in
+column 2 of the Schedule is liable on summary conviction to the maximum
+penalties respectively listed in columns 4 and 5 of the Schedule.
+(2)
+The penalties listed in the Schedule are maxima and a court may impose on
+an individual any penalty for an offence up to the amount of fine or period of
+imprisonment (or both) listed in respect of the offence.
+(3)
+A body corporate that commits an offence is liable to a maximum fine of 5
+times the maximum fine for the same offence if committed by an individual,
+as prescribed in the Schedule.

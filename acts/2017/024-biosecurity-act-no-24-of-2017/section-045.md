@@ -1,0 +1,18 @@
+45
+No plant or animal to be at large
+(1)
+No person may liberate or cause to be liberated from a biosecurity quarantine
+station, biosecurity seaport quarantine area, or biosecurity holding area or let
+go at large in Tuvalu any animal, plant or organism which is subject to
+biosecurity control under this Act.
+(2)
+A person who contravenes subsection (1) is not entitled to any compensation
+for loss of or damage to the animal, plant or organism occasioned by its being
+recaptured and confined or if necessary destroyed in accordance with Parts 7
+and 8.
+(3)
+A person who contravenes subsection (1) commits an offence and, in addition
+to the prescribed maximum penalty, is liable to pay the Director the cost of
+recapturing and confining or if necessary destroying the animal, plant or
+organism.
+PART VII – POWERS OF BIOSECURITY OFFICERS

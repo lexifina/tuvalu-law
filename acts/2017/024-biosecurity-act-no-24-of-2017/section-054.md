@@ -1,0 +1,31 @@
+54
+Recognising of articles
+(1)
+If an incoming regulated article which requires an import permit or a sanitary
+or phytosanitary certificate does not have the permit or certificate attached to
+it, a biosecurity officer may, after informing the importer, detain the article for
+reconsignment or destruction.
+(2)
+An incoming article that is a prohibited import must be reconsigned or
+destroyed.
+(3) Reconsignment is at the option and cost of the importer, but –
+Biosecurity Act 2017
+
+
+Act No.24 of 2017
+
+(a)
+reconsignment must be effected within a time specified by the
+officer, which must be reasonable in the circumstances;
+(b)
+if the biosecurity officer considers that the biosecurity risk of
+reconsignment is unacceptable, the option is not available.
+(4)
+The power to order reconsignment of an article under this section applies also
+to any container, crate, baggage, package or mail which carries it.
+(5)
+If reconsignment is not effected within the time specified under subsection
+(3)(a), or is not acceptable, the article or consignment must be destroyed.
+(6)
+No compensation is payable to the importer for the cost of reconsignment
+under this section.

@@ -1,0 +1,23 @@
+8
+Regulated pests and disease
+(1) The Minister may by order declare the pests or diseases –
+(a)
+the importation of which is prohibited for all purposes;
+(b)
+the importation of which is permitted subject to conditions specified by
+the Director under section 26;
+(c)
+which are under official control.
+(2)
+A person who imports or attempts to import a pest or disease which is
+prohibited under subsection (1)(a) commits an offence.
+(3)
+A person who imports or attempts to import a pest or disease which is
+regulated under subsection (1)(b) in breach of the conditions of import
+commits an offence.
+(4) Before making an order under this section, the Minister must obtain -
+(a)
+a pest risk analysis;
+(b)
+the advice of the Director and of relevant technical section heads.
+PART II – BOARD BIOSECURITY CONTROL

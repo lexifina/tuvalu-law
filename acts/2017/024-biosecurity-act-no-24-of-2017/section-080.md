@@ -1,0 +1,32 @@
+80
+Status of biosecurity register and records
+(1)
+The biosecurity register kept pursuant to section 79(1) must be made
+available for inspection and copying by members of the public during office
+hours at the office of the Director on payment of the prescribed fee.
+Biosecurity Act 2017
+
+Act No.24 of 2017
+
+
+(2)
+Copies of relevant extracts from the biosecurity register must be made
+available for inspection and copying by members of the public at the offices
+of the Ministry and at all Kaupule offices on payment of the prescribed fee.
+(3)
+Subject to any other Act, the biosecurity register and other records kept under
+section 79 must only be used for the purposes of this Act.
+(4)
+A copy of an entry in the biosecurity register which is certified by the
+Director to be an accurate copy may be produced in court as prima facie
+evidence of the entry.
+(5)
+The biosecurity register and other records kept under section 79 may be in
+electronic format, provided the information is readily retrievable and is
+protected against unintended loss and unauthorised alteration.
+(6)
+The Minister, on the advice of the Director, may by order determine the
+period for which entries in the biosecurity register and other records under
+section 79 must be kept, consistent with any other Act relating to public
+records.
+PART XI - ADMINISTRATION OF THE ACT

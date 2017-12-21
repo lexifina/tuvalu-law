@@ -1,0 +1,31 @@
+105 Specification
+(1)
+The Director may in writing specify –
+(a)
+documents and forms for use in connection with this Act, including the
+format of documents transmitted by electronic means;
+(b)
+the procedures for applying for and issuing permits and other
+documents;
+(c)
+all other matters that can or must be specified, as provided for in this
+Act.
+(2)
+If a matter is prescribed by regulations or an order, the regulations or order
+take precedence over a specification on the same matter.
+(3)
+Specifications must be entered in a biosecurity register maintained under
+section 79(2) and do not take effect until so entered.
+(4)
+Section 80 governs the evidential status of a specification contained in a
+biosecurity register.
+(5)
+Unless otherwise provided, section 104(1) does not apply to specifications
+made under this Act and entered in a biosecurity register, but they must be -
+(a)
+published in the biosecurity register and at the offices of the Director;
+(b)
+published in any operations manual provided to biosecurity officers
+pursuant to section 76(3)(b); and
+(c)
+made available to the public for inspection or purchase.

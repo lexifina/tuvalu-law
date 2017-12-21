@@ -1,0 +1,41 @@
+83
+Consultation and outsourcing
+(1)
+Before making subsidiary legislation, issuing directions or exercising other
+powers under this Act, the Minister, Secretary and Director should each
+obtain appropriate technical advice and consult relevant interested parties, but
+failure to do so does not invalidate the exercise of the relevant powers.
+(2)
+Before exercising a power under this Act that will or might affect matters
+within the responsibility of another government department or statutory
+authority (including but not limited to human health, natural resources,
+environment, tourism, postal services, shipping, aviation, transport and trade)
+the Minister, Secretary and Director should each consult the relevant
+department, authority or officer, but failure to do so does not invalidate the
+exercise of the power.
+
+Biosecurity Act 2017
+
+Act No.24 of 2017
+
+
+(3)
+The Ministry may, for the effective implementation of this Act, enter into
+memoranda of understanding or other agreements with other government
+departments and statutory authorities and with official agencies and private
+organizations in Tuvalu or elsewhere.
+(4)
+The Ministry may, subject to rules relating to procurement, tenders and other
+matters governing Government contracts –
+(a)
+hire the services of a laboratory for testing of samples;
+(b) hire consultants to perform biosecurity risk assessments and to carry
+out surveys authorised under this Act;
+(c) hire any treatment or other service deemed necessary for the effective
+implementation of this Act.
+(5)
+Outsourcing of services under subsection (4) –
+(a)
+requires legal capacity to enter into contracts;
+(b)
+does not confer on any person the powers of a biosecurity officer.

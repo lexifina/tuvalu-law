@@ -1,0 +1,26 @@
+86
+Safe carriage and safe working environment
+(l)
+If it is necessary for the purposes of this Act for a biosecurity officer to be
+transported to a conveyance, premises or place, the owner of the conveyance,
+Biosecurity Act 2017
+
+Act No.24 of 2017
+
+
+premises or place must ensure that the mode of transport provides safe
+carriage having regard to the conditions of travel.
+(2)
+If it is necessary for an officer to undertake inspection duties on a conveyance
+or premises, including a conveyance or premises owned by the Government,
+the person in charge of the conveyance or premises must provide –
+(a)
+a safe working environment for the officer;
+(b)
+adequate refreshment every 4 hours.
+(c)
+overnight accommodation, if required
+(3)
+The Minister’s power to make regulations under section 106 includes the
+power to make regulations, consistent with the health and safety Acts of
+Tuvalu, to enforce the obligations stated in subsection (1) and (2).
