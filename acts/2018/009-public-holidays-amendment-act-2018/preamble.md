@@ -1,0 +1,16 @@
+
+
+PUBLIC HOLIDAYS (AMENDMENT) ACT
+2018
+
+Section 1
+
+
+Act No.9 of 2018
+
+
+
+Act No.9 of 2018
+AN ACT TO AMEND THE SCHEDULE OF THE PUBLIC HOLIDAYS
+ACT
+Commencement [28th November, 2018]
