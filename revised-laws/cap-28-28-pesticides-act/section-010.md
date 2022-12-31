@@ -1,6 +1,7 @@
 10
 Import permit
-(1) Any person desiring to import a registered pesticide may apply in the
+(1)
+Any person desiring to import a registered pesticide may apply in the
 prescribed form to the Registrar for an import permit.
 (2)
 Provided that the application is valid, the Registrar shall issue to the applicant
@@ -10,7 +11,8 @@ period and for a specified quantity of pesticide.
 An import permit shall cease to be valid:
 (a)
 on its expiry or fulfilment of its quantity; or
-(b) on expiry without renewal, cancellation or suspension of the
+(b)
+on expiry without renewal, cancellation or suspension of the
 registration of the pesticide; or
 (c)
 on the failure of the holder of the import permit by 31 March of each
