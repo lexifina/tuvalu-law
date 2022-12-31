@@ -7,6 +7,10 @@ functions, the Department may —
 (a)
 impose a fee or charge that is fixed by any law, or by any regulation
 made under this Act; or
+Environment Protection Act
+
+
+
 (b)
 where no law or regulation sets the fee or charge, impose a fee or
 charge that is determined by the Minister.

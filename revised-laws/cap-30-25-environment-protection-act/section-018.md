@@ -42,5 +42,5 @@ offences for the breach of any requirements applying to the system of
 environmental impact assessment, and penalties for such offences being
 fines not exceeding $10,000, and terms of imprisonment not exceeding
 3 years.
-PART VI - POLLUTION CONTROL AND WASTE
-MANAGEMENT
+PART VI - POLLUTION CONTROL AND HAZARDOUS
+SUBSTANCES

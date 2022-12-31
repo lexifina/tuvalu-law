@@ -18,7 +18,7 @@ In its capacity as a competent authority, the Council may lawfully perform
 any function and exercise any power required to be performed or exercised in
 Environment Protection Act
 
-
+
 
 accordance with the relevant Convention, and any law which seeks to give
 effect to the Convention in Tuvalu.

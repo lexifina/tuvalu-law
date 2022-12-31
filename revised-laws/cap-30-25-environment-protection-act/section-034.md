@@ -8,3 +8,6 @@ Any person who fails to comply with the provisions of subsection (1)
 commits an offence and shall be liable to a fine not exceeding $500, and in
 the case of a corporation to a fine not exceeding $1,000 for each day that non-
 compliance continues.
+Environment Protection Act
+
+

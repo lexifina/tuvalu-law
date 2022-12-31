@@ -7,7 +7,7 @@ in whole) as may be necessary or appropriate for the efficient and effective
 administration of that function or the exercise of that power.
 Environment Protection Act
 
-
+
 
 (2)
 Nothing shall prevent the exercise of any function or power by the Minister

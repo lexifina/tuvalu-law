@@ -23,10 +23,7 @@ Cartagena Protocol to the Convention on Biological Diversity
 United Nations Convention to Combat Desertification
 (Adopted at Paris on 23 November 1972)
 8.
-Convention to Ban the Importation into Forum Island Countries of Hazardous
-and Radioactive Waste and to Control the Transboundary Movement and
-Management of Hazardous Waste within the South Pacific region.
-(Adopted at Waigani, PNG on 16 September 1995)
+deleted13
 9.
 Convention for the Protection of the Natural Resources and Environment of
 the South Pacific Region
@@ -43,12 +40,11 @@ Agreement Establishing the South Pacific Regional Environment Program
 11.
 Stockholm Convention on Persistent Organic Pollutants
 (Adopted at Stockholm on 23 May 2001)
-SCHEDULE CAP. 30.25
-Environment Protection Act
-
-
-
 12.
 Convention on International Trade in Endangered Species of Wild Fauna and
 Flora
 (Adopted at Washington on 3 March 1973)
+SCHEDULE CAP. 30.25
+Environment Protection Act
+
+

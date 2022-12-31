@@ -18,6 +18,10 @@ and
 (d)
 shall continue to have full force and effect unless ratification by
 Cabinet is declined.
+Environment Protection Act
+
+
+
 (3)
 An emergency regulation made in accordance with this section shall take
 effect notwithstanding that notice of it has not been published by exhibition in
