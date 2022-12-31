@@ -25,3 +25,5 @@ unlawfully casts or throws any such fluid or substance at or upon any
 person, or otherwise applies any such fluid or substance to the person of
 any person,
 is guilty of a felony, and shall be liable to imprisonment for life.
+
+

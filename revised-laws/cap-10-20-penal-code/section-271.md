@@ -13,9 +13,8 @@ company, fraudulently takes or applies for his own use or benefit, or for
 any use or purposes other than the use or purposes of such body
 corporate or public company, any of the property of such body
 corporate or public company; or
-
-
 (c)
+
 (i)
 being entrusted either solely or jointly with any other person with
 any property in order that he may retain in safe custody or apply,
@@ -34,5 +33,8 @@ any express trust created by a deed or any will, or any mortgagee of any
 property, real or personal, in respect of any act done by the trustee or
 mortgagee in relation to the property comprised in or affected by any such
 trust or mortgage.
+
+
+
 PART XXVIII - STEALING AND DAMAGING TREES,
 FIXTURES, ETC.

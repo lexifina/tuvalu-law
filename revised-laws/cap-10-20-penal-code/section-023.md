@@ -4,7 +4,8 @@ When a person counsels another to commit an offence, and an offence is actually
 committed after such counsel by the person to whom it is given, it is immaterial
 whether the offence actually committed is the same as that counselled or a different
 one, or whether the offence is committed in the way counselled or in a different
-
+
+
 
 way, provided in either case that the facts constituting the offence actually
 committed are a probable consequence of carrying out the counsel.

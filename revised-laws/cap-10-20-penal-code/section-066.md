@@ -15,10 +15,10 @@ imports any seditious publication, unless he has no reason to believe
 that it is seditious,
 shall be guilty of an offence and liable for a first offence to imprisonment for
 2 years and to a fine of $200, and for a subsequent offence to imprisonment
-for 3 years; and any seditious publication shall be forfeited to Her Majesty.
+for 3 years; and any seditious publication shall be forfeited to His Majesty.
 (2)
 Any person who without lawful excuse has in his possession any seditious
 publication shall be guilty of an offence and liable for a first offence to
 imprisonment for 1 year and to a fine of $100, and for a subsequent offence to
-imprisonment for 2 years; and such publication shall be forfeited to Her
+imprisonment for 2 years; and such publication shall be forfeited to His
 Majesty.

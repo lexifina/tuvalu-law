@@ -6,4 +6,6 @@ if the value of the property stolen amounts to $100; or
 (b)
 if he by any menace or threats puts any person being in such dwelling-
 house in bodily fear,
-is guilty of a felony, and shall be liable to imprisonment for 14 years.20
+is guilty of a felony, and shall be liable to imprisonment for 14 years.25
+
+

@@ -3,7 +3,8 @@
 Any male person who has sexual intercourse with a female person, who is to
 his knowledge his granddaughter, daughter, sister or mother, is guilty of a
 felony, and shall be liable to imprisonment for 7 years:
-
+
+
 
 Provided that if it is alleged in the information or charge and proved that the
 female person is under the age of 13 years, the offender shall be liable to
@@ -25,7 +26,8 @@ the guardian or guardians of such female during her minority or any less
 period, and the court may at any time vary or rescind the order by the
 appointment of any other person as such guardian, or in any other respect.
 (5)
-Any female person of or above the age of 15 years who with consent permits
+Any female person of or above the age of 18 years who with consent permits
 her grandfather, father, brother or son to have sexual intercourse with her
 (knowing him to be her grandfather, father, brother or son, as the case may
-be) shall be guilty of a felony and shall be liable to imprisonment for 7 years.
+be) shall be guilty of a felony and shall be liable to imprisonment for 7
+years.13

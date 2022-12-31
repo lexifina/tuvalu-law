@@ -5,5 +5,8 @@ of her mind was disturbed by reason of her not having full recovered from the ef
 of giving birth to the child or by reason of the effect of lactation consequent upon
 the birth of the child, then, notwithstanding that the circumstances were such that
 but for the provisions of this section the offence would have amounted to murder,
+
+
+
 she shall be guilty of felony, to wit, infanticide, and may for such offence be dealt
 with and punished as if she had been guilty of manslaughter of the child.

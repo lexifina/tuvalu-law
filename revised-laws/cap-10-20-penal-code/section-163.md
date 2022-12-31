@@ -15,4 +15,5 @@ that time.
 For the purposes of this section a ceremony of marriage by native custom
 celebrated within Tuvalu shall not be deemed to constitute a valid previous
 marriage.
-
+
+

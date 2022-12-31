@@ -10,13 +10,14 @@ other persons for carrying into effect the sentence described in such warrant.
 Except where otherwise provided in this Code or otherwise ordered by the
 court, every sentence shall be deemed to commence from and to include the
 whole of the day on which it was pronounced.
+
+
+
 (3)
 Every warrant for the execution of any sentence may be issued either by the
 judge or magistrate passing sentence or by the successor in office.
 (4)
 The court may at any time amend any defect in substance or in form in any
 order or warrant, and no omission or error as to the time and place, and no
-
-
 defect in form in any order or warrant given under this Code, shall be held to
 render void or unlawful any act done or intended to be done.

@@ -14,7 +14,8 @@ Any person who —
 (a)
 attempts unlawfully to set fire to any such thing as is mentioned in the
 last preceding section; or
-
+
+
 
 (b)
 wilfully and unlawfully sets fire to anything which is so situated that

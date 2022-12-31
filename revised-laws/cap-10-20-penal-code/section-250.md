@@ -5,7 +5,10 @@ if adhering to the realty then after severance therefrom, is capable of being
 stolen:
 Provided that, save as hereinafter expressly provided with respect to fixtures,
 growing things, and minerals as defined in the Mineral Development
-Licensing Act,19 anything attached to or forming part of the realty is not
+Licensing Act,24 anything attached to or forming part of the realty is not
+
+
+
 capable of being stolen by the person who severs the same from the realty,
 unless after severance he has abandoned possession thereof.
 (2)
@@ -27,8 +30,6 @@ pursued after escaping from confinement, but not at any other time.
 A creature wild by nature is deemed to be in a state or confinement so long as
 it is in a den, cage, sty, tank or other small enclosure, or is otherwise so placed
 that it cannot escape, and that its owner can take possession of it at pleasure.
-
-
 (6)
 Wild creatures in the enjoyment of their natural liberty are not capable of
 being stolen, but their dead bodies are capable of being stolen:

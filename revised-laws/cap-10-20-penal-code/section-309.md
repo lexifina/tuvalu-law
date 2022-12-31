@@ -11,8 +11,6 @@ possession of any such thing.
 (2)
 Any such person who has been examined by the court under the provisions of
 the preceding subsection may be charged with unlawfully having possession
-
-
 of such thing reasonably suspected to have been stolen or unlawfully obtained
 and any person so charged who, upon it being proved to the satisfaction of the
 court —
@@ -22,6 +20,9 @@ of such thing to the court; and
 (b)
 that there are reasonable grounds to suspect that such thing has been
 stolen or unlawfully obtained, fails to satisfy the court that he came by
+
+
+
 the same by lawful means, is guilty of a misdemeanour, and shall be
 liable to imprisonment for 6 months or to a fine of $100.
 (3)

@@ -2,7 +2,5 @@
 Any person who, with intent to commit or to facilitate the commission of a felony or
 misdemeanour, or to facilitate the flight of an offender after the commission or
 attempted commission of a felony or misdemeanour, administers or attempts to
-
-
 administer any stupefying or overpowering drug or thing to any person, is guilty of a
 felony, and shall be liable to imprisonment for life.

@@ -5,7 +5,8 @@ Any person who —
 (a)
 administers, or is present at and consents to the administering of, any
 oath, or engagement in the nature of an oath, purporting to bind the
-
+
+
 
 person who takes it to commit any offence punishable only with
 imprisonment for life; or

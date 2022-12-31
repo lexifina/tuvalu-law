@@ -1,5 +1,8 @@
 231 Other negligent acts causing harm
 Any person who unlawfully does any act, or omits to do any act which it is his duty
 to do, not being an act or omission specified in the preceding section, by which act
+
+
+
 or omission harm is caused to any person, is guilty of a misdemeanour, and shall be
 liable to imprisonment for 6 months.

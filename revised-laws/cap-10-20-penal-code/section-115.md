@@ -21,7 +21,8 @@ produce; or
 having attended a judicial proceeding to give evidence, remains in the
 room in which such proceeding is being had or taken after the witnesses
 have been ordered to leave such room; or
-
+
+
 
 (f)
 causes an obstruction or disturbance in the course of a judicial

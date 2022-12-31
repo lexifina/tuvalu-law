@@ -3,4 +3,5 @@ Any person who in Tuvalu conspires with another to commit a misdemeanour, or to
 do any act in any part of the world which if done in Tuvalu would be a
 misdemeanour, and which is an offence under the laws in force in the place where it
 is proposed to be done, is guilty of a misdemeanour.
-
+
+

@@ -20,12 +20,13 @@ material, any words, figures, letters, marks, lines or devices, the print
 whereof resembles in whole or in part any words, figures, letters,
 marks, lines or devices peculiar to and used in or on any currency note
 or bank note, or in or on any document entitling or evidencing the title
-
-
 of any person to any share of interest in any public stock, annuity, fund
-or debt of any part of Her Majesty’s dominions or of any foreign state,
+or debt of any part of His Majesty’s dominions or of any foreign state,
 or in any stock, annuity, fund or debt of any body corporate, company,
-or society, whether within or without Her Majesty’s dominions; or
+or society, whether within or without His Majesty’s dominions; or
+
+
+
 (d)
 uses or knowingly has in his custody or possession any plate, wood,
 stone, or other material, upon which any such words, figures, letters,

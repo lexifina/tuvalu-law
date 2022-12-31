@@ -3,9 +3,12 @@
 Forgery of any of the following documents, if committed with intent to
 defraud or deceive, is a felony and punishable with imprisonment for life, any
 document whatsoever having thereon or affixed thereto the stamp or
-impression of the Great Seal of the United Kingdom, Her Majesty’s Privy
-Seal, and privy signet of Her Majesty, Her Majesty’s Royal Sign Manual, or
-any other of Her Majesty’s official seals, or the public seal of Tuvalu.
+impression of the Great Seal of the United Kingdom, His Majesty’s Privy
+
+
+
+Seal, and privy signet of His Majesty, His Majesty’s Royal Sign Manual, or
+any other of His Majesty’s official seals, or the public seal of Tuvalu.
 (2)
 Forgery of any of the following documents, if committed with intent to
 defraud or deceive, is a felony, and punishable with imprisonment for
@@ -52,8 +55,6 @@ issue;
 any document made or issued by a head of a Government department or
 law officer of the Crown, or any document upon which, by the law or
 usage at the time in force, any court of justice or any officer might act:
-
-
 (g)
 any document or copy of a document used or intended to be used in
 evidence in any court of record, or any document which is made
@@ -61,6 +62,9 @@ evidence by law;
 (h)
 any certificate or consent required by any Act for the celebration of
 marriage,
+
+
+
 (i)
 any licence for the celebration of marriage which may be given by law;
 (j)

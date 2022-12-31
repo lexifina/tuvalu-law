@@ -6,6 +6,9 @@ with imprisonment for 5 years.
 (2)
 Any person who commits the offence of simple larceny after having been
 previously convicted of felony shall be liable to imprisonment for 10 years.
+
+
+
 (3)
 Any person who commits the offence of simple larceny, after having been
 previously convicted of any misdemeanour punishable under this Part or

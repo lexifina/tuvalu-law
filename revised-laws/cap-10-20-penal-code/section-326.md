@@ -2,11 +2,14 @@
 (1)
 Forgery is the making of a false document in order that it may be used as
 genuine, and in the case of the seals and dies mentioned in this Part the
+
+
+
 counterfeiting of a seal or die, and forgery with intent to defraud or deceive,
 as the case may be, shall be punishable as provided in this Part.
 (2)
 It is immaterial in what language a document is expressed or in what place
-within or without Her Majesty’s dominions it is expressed to take effect.
+within or without His Majesty’s dominions it is expressed to take effect.
 (3)
 Forgery of a document may be complete even if the document when forged is
 incomplete, or is not or does not purport to be such a document as would be

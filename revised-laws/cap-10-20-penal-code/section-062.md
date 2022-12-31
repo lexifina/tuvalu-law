@@ -4,7 +4,8 @@ Genocide
 A person commits the felony of genocide if he commits any of the following
 acts with intention to destroy, in whole or in part, a national, ethnical, racial or
 religious group, as such —
-
+
+
 
 (a)
 killing members of the group;

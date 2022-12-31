@@ -5,7 +5,8 @@ Any person who, being employed in the public service, and being charged by virtu
 of his employment with judicial or administrative duties respecting property of a
 special character or respecting the carrying on of any manufacture, trade or business
 of a special character, and having acquired or holding, directly or indirectly a private
-
+
+
 
 interest in any such property, manufacture, trade or business, discharges any such
 duties with respect to the property, manufacture, trade or business in which he has

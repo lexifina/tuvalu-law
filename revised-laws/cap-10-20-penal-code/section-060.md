@@ -15,5 +15,5 @@ of any class of persons,
 shall be guilty of a misdemeanour and shall be liable to imprisonment for 1 year or
 to a fine of $200.
 61
-repealed 8
+repealed 9
 PART VIII - OFFENCES AGAINST THE LAW OF NATIONS

@@ -30,7 +30,8 @@ under the age of 15 years who lets for hire or otherwise disposes of such
 minor with intent that such minor shall at any age be employed or used for the
 purpose of prostitution or unlawful sexual intercourse with any person or for
 any unlawful and immoral purpose, or knowing it to be likely that such minor
-
+
+
 
 at any age will be employed or used for any such purpose, shall be guilty of
 misdemeanour, and shall be liable for imprisonment for 2 years.

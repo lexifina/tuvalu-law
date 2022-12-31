@@ -12,4 +12,4 @@ coming into effect of a notice prohibiting the importation of such publication,
 deliver such publication or extract therefrom to the officer in charge of the nearest
 police station, and in default thereof shall be guilty of an offence and liable to
 imprisonment for 1 year and to a fine of $100; and such publication or extract
-therefrom shall be forfeited to Her Majesty.
+therefrom shall be forfeited to His Majesty.

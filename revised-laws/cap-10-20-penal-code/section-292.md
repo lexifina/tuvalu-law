@@ -5,8 +5,6 @@ breaks and enters the dwelling-house of another with intent to commit
 any felony therein; or
 (b)
 breaks out of the dwelling-house of another, having —
-
-
 (i)
 entered the said dwelling-house with intent to commit any felony
 therein; or

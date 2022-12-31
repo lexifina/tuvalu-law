@@ -2,7 +2,8 @@
 Any person who wilfully obstructs or resists any person lawfully charged with the
 execution of an order or warrant of any court shall be guilty of a misdemeanour, and
 shall be liable to imprisonment for 1 year.
-
+
+
 
 PART XIV - MISCELLANEOUS OFFENCES AGAINST PUBLIC
 AUTHORITY

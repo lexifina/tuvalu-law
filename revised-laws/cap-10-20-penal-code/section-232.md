@@ -5,4 +5,3 @@ other person, or knowingly or negligently omits to take such care with any
 poisonous substance in his possession as is sufficient to guard against probable
 danger to human life from such poisonous substance, is guilty of a misdemeanour,
 and shall be liable to imprisonment for 6 months, or a fine of $200.
-

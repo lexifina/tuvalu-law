@@ -12,4 +12,5 @@ makes, in the name of any other person, before any court or person lawfully
 authorised to take such an acknowledgement, an acknowledgement or liability of
 any kind, or an acknowledgement of a deed or other instrument, is guilty of a felony,
 and shall be liable to imprisonment for 7 years.
-
+
+

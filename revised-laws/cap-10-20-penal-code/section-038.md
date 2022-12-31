@@ -11,6 +11,8 @@ absolutely or conditionally.
 (2)
 An order made under this section shall, for the purpose of revesting or
 restoring stolen property, and of enabling the court to make any order under
+
+
+
 sections 155 and 156 of the Criminal Procedure Code, have the like effect as a
 conviction.
-

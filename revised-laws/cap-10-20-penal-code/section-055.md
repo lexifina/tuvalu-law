@@ -2,7 +2,7 @@
 Aiding prisoners of war to escape
 Any person who —
 (a)
-knowingly and advisedly aids an alien enemy of Her Majesty, being a
+knowingly and advisedly aids an alien enemy of His Majesty, being a
 prisoner of war in Tuvalu, whether such prisoner is confined in a prison
 or elsewhere, or is suffered to be at large on his parole, to escape from
 his prison or place of confinement, or, if he is at large on his parole, to

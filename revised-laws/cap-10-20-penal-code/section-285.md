@@ -3,4 +3,7 @@ Any person who unlawfully and without claim of right but not so as to be guilty 
 stealing, takes or converts to his own use or to the use of any other person any
 vehicle or cycle, however propelled, or any vessel, is guilty of a misdemeanour, and
 shall be liable to imprisonment for 12 months and to a fine of $200.
+
+
+
 PART XXX - ROBBERY AND EXTORTION

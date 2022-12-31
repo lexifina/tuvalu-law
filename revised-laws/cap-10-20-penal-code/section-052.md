@@ -3,8 +3,8 @@ Inciting to mutiny
 Any person who advisedly attempts to effect any of the following purposes, that is
 to say —
 (a),
-to seduce any person serving in Her Majesty’s naval, military, or air
-forces or any police officer from his duty and allegiance to Her
+to seduce any person serving in His Majesty’s naval, military, or air
+forces or any police officer from his duty and allegiance to His
 Majesty; or
 (b)
 to incite any such person to commit an act of mutiny or any traitorous

@@ -15,7 +15,8 @@ elsewhere; or
 (d)
 procures or attempts to procure a woman or girl to leave her usual place
 of abode in Tuvalu (such place not being a brothel), with intent that she
-
+
+
 
 may for the purposes of prostitution become an inmate of or frequent a
 brothel either in Tuvalu or elsewhere,

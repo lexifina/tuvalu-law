@@ -3,3 +3,5 @@ Any person who wilfully kills any animal with intent to steal the carcase, skin 
 part of the animal killed, is guilty of felony, and shall be liable to the same
 punishment as if he had stolen such animal, provided that the offence of stealing the
 animal so killed would have amounted to felony.
+
+

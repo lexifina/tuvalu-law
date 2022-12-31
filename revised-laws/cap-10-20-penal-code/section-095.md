@@ -10,7 +10,8 @@ employed in the public service, shall be guilty of a misdemeanour.
 (2)
 A prosecution for an offence under this section shall not be instituted except
 by or with the sanction of the Attorney-General.
-
+
+
 
 PART X1 - PERJURY AND FALSE STATEMENTS AND
 DECLARATIONS

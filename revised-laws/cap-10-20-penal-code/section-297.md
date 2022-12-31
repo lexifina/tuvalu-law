@@ -24,8 +24,6 @@ corporate or public company, with intent to defraud, destroys, alters,
 mutilates or falsifies any book, paper, writing or valuable security
 belonging to the body corporate or public company, or makes or
 concurs in the making of any false entry, or omits or concurs in
-
-
 omitting any material particular in any book of account or other
 document, or
 (b)
@@ -43,6 +41,9 @@ knows to be false in any material particular, with intent to deceive or
 defraud any member, shareholder or creditor of such body corporate or
 public company, or with intent to induce any person to become a
 shareholder or partner therein, or to entrust or advance any property to
+
+
+
 such body corporate or public company, or to enter into any security for
 the benefit thereof,
 is guilty of a misdemeanor, and shall be liable to imprisonment for 7 years.

@@ -30,6 +30,8 @@ movable property of the offender by distress and sale under
 warrant:
 Provided that if the sentence directs that in default of payment of the
 fine the offender shall be imprisoned, and if such offender has
+
+
+
 undergone the whole of such imprisonment in default, no court shall
 issue a distress warrant.
-

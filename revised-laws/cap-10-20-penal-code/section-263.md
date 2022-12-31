@@ -16,4 +16,3 @@ any part of any vessel in distress, wrecked, stranded, or cast on shore,
 or any goods, merchandise, or articles of any kind belonging to such
 vessel,
 is guilty of a felony, and shall be liable to imprisonment for 14 years.
-

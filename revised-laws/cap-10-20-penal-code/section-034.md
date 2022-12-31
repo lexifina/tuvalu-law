@@ -14,8 +14,10 @@ the sum so paid bears to the sum for which he is liable.
 (3)
 The officer in charge of a prison in which a person is confined who is desirous
 of taking advantage of the provisions of the preceding subsection shall, on
+
+
+
 application being made to him by such prisoner, at once take him before a
 court and such court shall certify the amount by which the term of
 imprisonment originally awarded is reduced by such payment in part
 satisfaction, and shall make such order as is required in the circumstances.
-

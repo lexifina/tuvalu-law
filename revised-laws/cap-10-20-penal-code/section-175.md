@@ -1,9 +1,9 @@
 175 Wearing of uniform without authority prohibited
 (1)
-Any person who, not being a person serving in Her Majesty’s naval, military
+Any person who, not being a person serving in His Majesty’s naval, military
 or air forces, or in any police force in the United Kingdom, or in any British
-possession, in any country under the protection of Her Majesty, or in respect
-of which Her Majesty has accepted a mandate, wears without the permission
+possession, in any country under the protection of His Majesty, or in respect
+of which His Majesty has accepted a mandate, wears without the permission
 of the Minister the uniform of any of those forces, or any dress having the
 appearance or bearing any of the regimental or other distinctive marks of such
 uniform, is guilty of an offence, and shall be liable to imprisonment for 1
@@ -25,7 +25,8 @@ of $40.
 Any person who, not being in the service of Tuvalu or having previously
 received the written permission of the Minister so to do, imports or sells or
 has in his possession for sale any such uniform as aforesaid, or the buttons or
-
+
+
 
 badges appropriate thereto, is guilty of misdemeanour, and shall be liable to
 imprisonment for 6 months, or to a fine of $100.

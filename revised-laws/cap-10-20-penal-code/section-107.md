@@ -4,7 +4,8 @@ oath are immaterial if the court or person before whom the oath is taken has pow
 to administer an oath for the purpose of verifying the statement in question and if the
 oath has been administered in a form and with ceremonies which the person taking
 the oath has accepted, without objection or has declared to be binding on him.
-
+
+
 
 PART XII - OTHER OFFENCES RELATING TO THE
 ADMINISTRATION OF JUSTICE

@@ -15,4 +15,5 @@ determined in a summary manner by a magistrate.
 (4)
 In this section reference to breaking shall include references to cutting,
 binding, and defacing.
-
+
+

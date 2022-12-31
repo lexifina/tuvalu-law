@@ -21,6 +21,7 @@ so bound in default of compliance with the order, to be imprisoned for 3
 months or until such earlier time as he so complies:
 Provided that a defendant who has been sentenced to more than 6 months’
 imprisonment shall not be bound over under this subsection:
+
 And provided further that a complainant shall not be bound over under the
 powers contained in this subsection unless he shall have been given an
 opportunity to address the court personally or by an advocate as to why he

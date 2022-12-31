@@ -3,6 +3,9 @@
 A person who breaks any part, whether external or internal, of a building, or
 opens by unlocking, pulling, pushing, lifting or any other means whatever,
 any door, window, shutter, cellar flap or other thing intended to close or cover
+
+
+
 any opening in a building, or an opening giving passage from one part of a
 building to another, is deemed to break the building.
 (2)

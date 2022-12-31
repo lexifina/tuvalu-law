@@ -14,7 +14,8 @@ over the movements of a prostitute in such a manner as to show that he is
 aiding, abetting or compelling her prostitution with any other person, or
 generally, he shall, unless he shall satisfy the court to the contrary be deemed
 to be knowingly living on the earnings of prostitution.
-
+
+
 
 146 Woman for gain controlling, etc., prostitution of another woman
 Every woman who is proved to have, for the purpose of gain, exercises control,

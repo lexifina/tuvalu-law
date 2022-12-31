@@ -29,7 +29,8 @@ are deemed idle and disorderly persons, and shall be liable to imprisonment
 for 2 months or to a fine of $20:
 Provided that in the event of conviction under this section the magistrate may
 in addition to or in lieu of any fine or imprisonment imposed as aforesaid by
-
+
+
 
 order direct that the person convicted, not being ordinarily resident within the
 place or district in which such person is ordinarily resident and that he shall

@@ -12,4 +12,4 @@ or landlord lets the same or any part thereof with the knowledge that
 such premises or some part thereof are or is to be used as a brothel or is
 wilfully a party to the continued use of such premises or any part
 thereof as a brothel,
-shall be guilty of a misdemeanour.11
+shall be guilty of a misdemeanour.12

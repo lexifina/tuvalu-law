@@ -1,7 +1,8 @@
 369 Presumption as to corrupt practices
 Where in any proceedings against a person for an offence under this Part it is proved
 that any money, gift or other consideration has been paid or given to or received by
-
+
+
 
 a person in the employment of the Crown or any Government department or
 Kaupule or other public body, by or from a person or agent of a person holding or

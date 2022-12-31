@@ -2,6 +2,9 @@
 Any person who —
 (a)
 steals a mail bag; or
+
+
+
 (b)
 steals from a mail bag, post office, post office letter box, officer of the
 post office, or mail, any postal packet in course of transmission by Post;

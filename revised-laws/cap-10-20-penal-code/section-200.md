@@ -5,8 +5,6 @@ not the immediate or the whole cause of death in any of the following cases —
 if he inflicts bodily injury on another person in consequence of which
 that other person undergoes surgical or medical treatment which causes
 death. In this case it is immaterial whether the treatment was proper or
-
-
 mistaken, if it was employed in good faith and with common
 knowledge and skill; but the person inflicting the injury is not deemed
 to have caused the death if the treatment which was its immediate cause

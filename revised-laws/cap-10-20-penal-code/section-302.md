@@ -3,8 +3,6 @@ Any person who —
 (a)
 in incurring any debt or liability obtains credit by any false pretence or
 by means of any other fraud; or
-
-
 (b)
 with intent to defraud his creditors or any of them, makes or causes to
 be made any gift, delivery or transfer of or any charge on his property;
@@ -15,3 +13,5 @@ removes any part of his property, after or within 2 months before the
 date of any unsatisfied judgment or order for payment of money
 obtained against him,
 is guilty of a misdemeanour, and shall be liable to imprisonment for 1 year.
+
+

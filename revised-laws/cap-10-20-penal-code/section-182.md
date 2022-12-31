@@ -22,4 +22,5 @@ Any person who enters by night any dwelling-house, or any verandah or
 passage attached thereto, or any yard, garden or other land adjacent to or
 within the curtilage of such dwelling-house, without lawful excuse, is guilty
 of a misdemeanour, and shall be liable to imprisonment for 1 year.
-
+
+

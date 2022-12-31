@@ -13,11 +13,12 @@ for the time being in force; or
 in any oral declaration or oral answer which he is required to make by,
 under or in pursuance of any Act for the time being in force,
 shall be guilty of a misdemeanour.
-
+
+
 
 (2)
 For the purposes of this section “statutory declaration” means a declaration
-made by virtue of the Oaths and Statutory Declarations Act.10
+made by virtue of the Oaths and Statutory Declarations Act.11
 101 False declarations, etc., to obtain registration, etc., for carrying on a
 vocation
 Any person who —

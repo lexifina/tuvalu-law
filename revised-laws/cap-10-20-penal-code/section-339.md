@@ -3,6 +3,9 @@
 Any person who, without lawful authority or excuse the proof whereof lies on
 the accused, imports into Tuvalu or purchases or receives from any person, or
 has in his custody or possession, a forged currency note or bank note,
+
+
+
 knowing the same to be forged, is guilty of a felony, and shall be liable to
 imprisonment for 14 years.
 (2)

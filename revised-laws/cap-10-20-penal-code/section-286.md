@@ -26,8 +26,6 @@ any property or valuable thing; or
 (b)
 utters, knowing the contents thereof, any letter or writing accusing or
 threatening to accuse any other person (whether living or dead) of any
-
-
 crime to which this section applies, with intent to extort or gain thereby
 any property or valuable thing from any person; or
 (c)
@@ -47,6 +45,9 @@ any part of any valuable security, or to write, impress or affix the name
 of any person, company, firm or co-partnership, or the seal of any body
 corporate, company or society upon or to any paper or parchment in
 order that it may be afterwards made or converted into or used or dealt
+
+
+
 with as a valuable security, is guilty of a felony, and shall be liable to
 imprisonment for life.
 (3)

@@ -10,8 +10,6 @@ derangement), that person shall be guilty of a misdemeanour, and shall be
 liable to imprisonment for 5 years.
 (2)
 For the purposes of this section —
-
-
 (a)
 a parent or other person legally liable to maintain a child or young
 person shall be deemed to have neglected him in a manner likely to
