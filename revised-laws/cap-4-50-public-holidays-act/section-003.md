@@ -5,7 +5,7 @@ All bills of exchange and promissory notes which are due and payable on any
 public holiday shall be payable and in case of non-payment may be noted and
 protested on the day next following such public holiday, and any such noting
 
-
+
 
 and protest shall be as valid as if made on the day on which the bill or note
 was made due and payable.
