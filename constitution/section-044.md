@@ -1,9 +1,17 @@
 44
-Initial citizenship under the Constitution
-Every person who, immediately before the date on which this Constitution took
-effect, was a citizen of Tuvalu by virtue of —
+Interpretation of Part III
+(1)
+For the purposes of this Part, a person born on board –
 (a)
-Chapter III (Citizenship) of the Independence Constitution; or
+a registered vessel or aircraft; or
 (b)
-the Citizenship Ordinance 1979,
-is as at that date a citizen of Tuvalu for the purposes of this Constitution.
+an unregistered vessel or aircraft of the Government of any country,
+shall be considered to have been born –
+(c)
+in the place where the vessel or aircraft was registered; or
+(d)
+in that country, as the case may be.
+(2)
+For the purposes of this Part, a foundling discovered at any time in Tuvalu shall,
+in the absence of proof to the contrary, be considered to have been born in
+Tuvalu.

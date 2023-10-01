@@ -1,12 +1,16 @@
 93
-Candidature
+Qualifications of registration
 (1)
-A candidate for election to Parliament must be —
+Subject to section 94 (disqualification from registration), a person is entitled to
+be registered as an elector in Parliamentary elections if, and is not entitled to be
+registered as such an elector unless –
 (a)
-qualified for election as a member of Parliament; and
+he is a citizen of Tuvalu; and
 (b)
-nominated in accordance with an Act of Parliament.
+he has attained the age of 18 years; and
+(c)
+he satisfies such other requirements (whether as to residence or
+otherwise) as are prescribed by an Act of Parliament.
 (2)
-A member of Parliament is not qualified to be a candidate.
-
-
+A person is not entitled to be registered as an elector in Parliamentary elections
+in more than one electoral district at the same time.

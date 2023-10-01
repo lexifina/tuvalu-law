@@ -1,16 +1,104 @@
-163 Suspension of prescribed officials
+163 Special cases of appointments
 (1)
-If the question of removing a person from office has been referred to a
-tribunal under section 162 (removal of prescribed officials from office), the
-appropriate authority may suspend him from office.
+This section shall be read subject to section 146 (localization).
 (2)
-A suspension under subsection (1) —
+The Auditor-General –
 (a)
-may be lifted at any time by the appropriate authority; and
+shall be appointed by the Head of State, acting in accordance with the
+advice of the Public Service Commission, and with the approval of
+Parliament signified by resolution; and
 (b)
-ceases to have effect if the tribunal advises the appropriate authority
-that the person concerned should not be removed from office.
+may be suspended or removed from office in accordance with Division
+5 (Removal, etc., of Certain Officials).
 (3)
-A person suspended under this section shall receive remuneration or other
-entitlements in accordance with the policy in force for the time being in the
-Public Service and provided for in General Administrative Orders.
+The Secretary to Government and Secretaries to Ministries –
+(a)
+shall be appointed by the Head of State, acting in accordance with the
+advice of the cabinet given after consultation with the Public Service
+Commission; and
+(b)
+may be suspended or removed from office in accordance with Division
+5 (Removal, etc., of Certain Officials).
+(4)
+The Attorney-General –
+(a)
+shall be appointed by the Head of State, acting in accordance with the
+advice of the Cabinet given after consultation with the Public Service
+Commission; and
+(b)
+may be suspended or removed from office in accordance with Division 5
+(Removal, etc., of Certain Officials).
+(5)
+The Commissioner of Police –
+(a)
+shall be appointed by the Head of State, acting in accordance with the
+advice of the Cabinet given after consultation with the Public Service
+Commission; and
+(b)
+may be suspended or removed from office in accordance with Division 5
+(Removal, etc., of Certain Officials).
+(6)
+The Director of Public Prosecutions –
+(a)
+shall be appointed by the Head of State acting in accordance with the
+advice of the Public Service Commission given after consultation with
+the Cabinet; and
+(b)
+may be suspended or removed from office under Division 5 (Removal,
+etc., of Certain Officials).
+(7)
+The Personal Staff of the Governor-General –
+The Constitution of Tuvalu Act 2023
+
+
+
+(a)
+shall be appointed by the Governor-General acting in his own deliberate
+judgement; and
+(b)
+may be suspended or removed by the Governor-General acting in his
+own deliberate judgement.
+(c)
+The Personal Staff of the Governor-General shall be members of the
+State Services.
+DIVISION 5 - REMOVAL, ETC., OF CERTAIN OFFICIALS
+164 Interpretation of Division 5
+In this Division –
+“the appropriate authority”, in relation to an office or position to which this
+Division applies, means –
+(a)
+the person or authority having power to make appointments to the office
+or position, acting in accordance with the prescribed manner of exercise
+of that power; or
+(b)
+some other person or authority prescribed for a particular case;
+“member of the appropriate authority”, in a case where the appropriate
+authority acts in accordance with the advice of, or after consultation with,
+any other person or authority, includes –
+(a)
+that other person or authority; and
+(b)
+a member of that other authority.
+165 Application of Division 5
+(1)
+This Division applies to the offices of –
+(a)
+Secretary to Government; and
+(b)
+Attorney-General; and
+(c)
+Auditor-General; and
+(d)
+Commissioner of Police; and
+(e)
+members of the Public Service Commission; and
+(f)
+Director of Public Prosecutions,
+and any other office or position to which this Division is applied by an Act of
+Parliament.
+(2)
+The provisions of this Division shall be read subject to section 146
+(localization).
+The Constitution of Tuvalu Act 2023
+
+

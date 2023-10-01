@@ -1,24 +1,14 @@
 60
-Performance of certain ceremonial, etc., functions
-(1)
-With the approval of the Prime Minister, the Governor-General may authorize
-a person to perform, on his behalf and in his name, any of the ceremonial or
-formal functions of the Head of State or of the Governor-General.
-(2)
-Subsection (1) does not apply to —
+Provision to the Governor-General of information as to the conduct of
+government
+The Governor-General, as the representative of the Sovereign, is entitled –
 (a)
-any function conferred by this Constitution on the Head of State or on
-the Governor-General; or
+to be informed by the Prime Minister concerning the general conduct of
+the government of Tuvalu; and
+The Constitution of Tuvalu Act 2023
+
+
+
 (b)
-except as provided for by an Act of Parliament, any function conferred
-by or under any Act of Parliament on the Head of State or the
-Governor-General; or
-(c)
-any other function certified by the Prime Minister to have a legal or
-practical effect, or to be more than only ceremonial or formal.
-
-
-
-PART V
-THE EXECUTIVE
-DIVISION 1 - THE EXECUTIVE AUTHORITY OF TUVALU
+to be given by the Prime Minister any information that he asks for with
+respect to any particular matter relating to the government of Tuvalu.

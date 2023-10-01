@@ -1,19 +1,8 @@
-150 Independence of the Commission
+150 Remuneration, etc, of members of the Commission
 (1)
-Subject to section 15 (independence) of Schedule 1, in personnel matters the
-Public Service Commission shall comply with any general directions as to
-policy given by the Cabinet, but otherwise is not subject to direction or
-control by any other person or authority.
+The salary or other remuneration of the Chairman and the other members of the
+Public Service Commission are as provided for in section 173 (remuneration of
+certain officials).
 (2)
-A policy direction given under subsection (1) —
-(a)
-shall be published in any manner prescribed for the publication of
-subordinate legislation; and
-(b)
-shall immediately be forwarded by the Minister responsible for Public
-Service matters to the Speaker, for presentation to Parliament.
-(3)
-Except in relation to personnel matters, the Public Service Commission is
-responsible to the Cabinet for the performance of its functions.
-
-
+The other conditions of employment of a member of the Commission are as
+prescribed by or under an Act of Parliament.

@@ -1,38 +1,24 @@
-111 Procedure on Bills, etc
+111 Quorum of Parliament
 (1)
-Subject to this Constitution, any member of Parliament may, in accordance
-with the Rules of Procedure of Parliament —
-(a)
-introduce a Bill in Parliament; or
-(b)
-propose a motion for debate in Parliament; or
-(c)
-present a petition to Parliament,
-and it shall be disposed of in accordance with this Constitution and the Rules.
+Subject to subsection (3), the quorum for a meeting of Parliament is one more
+than one half of the total membership, ignoring any fraction which may arise in
+calculating one half of the total membership.
 (2)
-Subject to section 2 (the area of Tuvalu), with the exception of —
+If at any time –
 (a)
-Appropriation Bills; and
+the Speaker declares that a quorum in accordance with subsection (1) is
+not present; and
 (b)
-Bills certified by the Head of State, acting in accordance with the
-advice of the Cabinet, to be —
-(i)
-urgent; or
-(ii)
-not of general public importance,
-Parliament shall not proceed upon a Bill after its first reading until the next
-session of Parliament, and after the first reading the Clerk of Parliament shall
-circulate the Bill to all local governments for consideration and comment.
+after such interval as is prescribed in the Rules of Procedure of
+Parliament for the purpose such a quorum is again not present,
+the Speaker shall adjourn Parliament until a time and date that he thinks
+appropriate.
+The Constitution of Tuvalu Act 2023
+
+
+
 (3)
-Parliament shall consider and dispose of any comments received under
-subsection (2).
-(4)
-Parliament shall not proceed —
-(a)
-further than the first reading of a Bill for any purpose referred to in
-section 166(1) (which relates to Executive initiative); or
-(b)
-on a motion or amendment which would have a similar effect, without
-the recommendation of a Minister as required by section 166(1) (which
-relates to Executive initiative).
-DIVISION 6 - MISCELLANEOUS
+If at the time and date fixed by the Speaker under subsection (2) a quorum in
+accordance with subsection (1) is not present, the number of members of
+Parliament actually present and qualified to take part in the proceedings is a
+quorum for the purposes of that day's sitting.

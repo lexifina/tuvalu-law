@@ -1,5 +1,10 @@
 50
-The office of Head of State
-In addition to the other functions of the office, the office of Head of State is a
-symbol of the unity and identity of Tuvalu, and the Head of State is entitled to
-proper respect accordingly.
+Succession to the Crown
+The provisions of this Constitution referring to the Sovereign extend, in accordance
+with section 13 (references to the Sovereign of Tuvalu) of Schedule 1, to the Heirs
+and Successors of the Sovereign according to law.
+The Constitution of Tuvalu Act 2023
+
+
+
+DIVISION 2 - FUNCTIONS OF THE HEAD OF STATE

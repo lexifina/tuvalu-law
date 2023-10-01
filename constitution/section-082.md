@@ -1,28 +1,38 @@
 82
-Composition of Parliament
+Commutation, etc, of sentences
 (1)
-Subject to subsection (3), Parliament shall consist of such number of members
-as is fixed by or under an Act of Parliament and a Bill for an Act to amend the
-number of members so fixed shall not be passed by Parliament unless it is
-supported at its Third Reading by the votes of not less than two-thirds of the
-members of Parliament.
-(2)
-The members shall be directly elected in accordance with this Constitution
-and, subject to this Constitution, in accordance with an Act of Parliament.
-(3)
-The number of members of Parliament shall not be less than twelve.
-
-
-
-(4)
-For the purpose of the election of the members of Parliament, electoral
-districts shall be established, having —
+The Head of State, acting in accordance with the advice of the Cabinet, may –
 (a)
-such boundaries; and
+grant to a person a pardon, either free or subject to lawful conditions, for
+an offence; or
 (b)
-such number of elected representatives,
-as are prescribed by or under an Act of Parliament.
-(5)
-Nothing in this Constitution prevents an Act of Parliament from making
-special provision for the representation of a part of Tuvalu with special
-electoral problems, or related problems.
+relieve a person from any disability imposed by this Constitution or by
+or under an Act of Parliament because of a conviction under,
+or a contravention of, or a failure to comply with, a law of a country other than
+Tuvalu; or
+(c)
+grant to a person a delay, either indefinite or for a specified period, in the
+enforcement of any penalty imposed on that person for an offence; or
+(d)
+substitute a less severe form of punishment for any punishment imposed
+on a person for an offence; or
+(e)
+remit the whole or part of –
+(i)
+any punishment imposed on a person for an offence; or
+(ii)
+any penalty, fine or forfeiture otherwise due to the Government on
+account of an offence.
+(2)
+In any case in which the power of mercy is exercised in accordance with
+subsection (1), the Prime Minister shall present to Parliament –
+(a)
+if the power is exercised during a meeting of Parliament - during that
+meeting; or
+(b)
+if the power is exercised at any other time - during the next meeting of
+Parliament,
+a statement giving details of the exercise of the power and of the reasons for it.
+PART VI
+PARLIAMENT AND LAW-MAKING
+DIVISION 1 - PARLIAMENT

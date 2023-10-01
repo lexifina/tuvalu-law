@@ -1,22 +1,21 @@
-151 Appeals within State Services
+151 Tenure of office of members of the Commission
 (1)
-The independence conferred on the Public Service Commission by section
-150 (independence of the Commission) is not affected by any provision of an
-Act of Parliament providing for an appeal, to an independent tribunal or
-authority established by an Act of Parliament, from —
+A member of the Public Service Commission vacates his office or position –
 (a)
-a decision of the Commission; or
+if he is removed from office under Division 5 (Removal etc., of certain
+officials); or
 (b)
-any recommendation or advice to the Commission; or
+subject to subsection (2), if he resigns by notice in writing to the Head of
+State; or
 (c)
-any advice proposed to be given by the Commission to the Head of
-State
+if he ceases to be qualified for appointment by virtue of section 149(2)
+(which relates to disqualification from appointment); or
+(d)
+at the end of the period of four years after the date of his appointment.
 (2)
-The provisions of section 150 (independence of the Commission) and of
-subsection (1) apply to and in relation to any tribunal or authority that may be
-established under subsection (1) in the same way as they apply to and in
-relation to the Public Service Commission.
-152 Procedures, etc., of the Commission
-Subject to any Act of Parliament, the provisions of Schedule 3 (Procedures etc., of
-the Public Service Commission and Certain Tribunals) apply to and in respect of the
-Public Service Commission.
+A resignation under subsection (1)(b) takes effect on the date on which it is
+received by the Head of State, or on such later date as is fixed by agreement
+between the member and the Minister responsible for Public Service matters.
+The Constitution of Tuvalu Act 2023
+
+
