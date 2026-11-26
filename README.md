@@ -1,28 +1,30 @@
 # Tuvalu: law history in git
 
-The law of Tuvalu as a git history, once it can be built: one file per provision, one commit per version on the day it took effect, and the act that made each change as the commit's author. `git blame` will name the act behind every line; `git log` will list every change to a provision; picking a date will give the text in force that day.
+The law of Tuvalu as a git history: one file per section, one commit per version on the day it took effect, and the law that made each version as the commit's author. `git blame` names the law behind every line; `git log` lists every version of a section; picking a date gives the text in force that day.
 
-Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is Tuvalu's national law, which global-law reads at `tuvalu/national/acts/`.
+Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is Tuvalu's national law, which global-law reads at `tv/national/acts/`.
 
-**What is in it now:** no law text. [`SOURCES.md`](SOURCES.md) records the official source, from Lexifina's register of world law sources (28 October 2026), and [`REPRODUCE.md`](REPRODUCE.md) says how these files were made. There is nothing yet to run git commands on, and global-law, which already lists Tuvalu, has no Tuvaluan text to search.
+**What is in it now:** 132 laws in 136 dated versions, 1976 to 2023: the Constitution (2008 Revised Edition, then the Constitution of Tuvalu Act 2023), 85 chapters of the Revised Edition of the Laws (the Penal Code in its 2008 and 2022 editions among them), 30 Acts and 16 pieces of subsidiary legislation as made. The layout is in [`STRUCTURE.md`](STRUCTURE.md); 37 texts held back (no reliable date, page scans, duplicates) are listed in [`data/held.json`](data/held.json).
 
-**Why there is none.** The copyright notice of Tuvalu Legislation Online, the official site, says: "A user may download, store in cache, display, print and copy the material in unaltered form only. A user may not transmit, distribute or commercialise the material without the permission of the Government of Tuvalu." Building is paused until the Government of Tuvalu gives that permission.
+**Where the text comes from.** The copyright notice of Tuvalu Legislation Online, the official site, says: "A user may download, store in cache, display, print and copy the material in unaltered form only. A user may not transmit, distribute or commercialise the material without the permission of the Government of Tuvalu." No text is taken from it. The texts here are secondary copies of the official PDFs held by FAOLEX and WIPO Lex, each commit marked `Source-status: secondary copy (...)`; [`REPRODUCE.md`](REPRODUCE.md) says how they were dated and split.
 
-**What is planned:** the Constitution and every act and regulation, with the versions the site keeps for each: the Revised Editions of the laws in force at 31 December 2008 and at 31 December 2022, as PDFs with a text layer, and the acts made since. The 2022 edition's endnotes name the act that amended each provision and the day it commenced, so each change can be credited to that act on that day.
+**What is missing:** most chapters of the Revised Edition, including the Criminal Procedure Code and the Evidence Act, which neither secondary source holds, and the amendments made between the 2008 and 2022 editions. They need the official site.
 
-The laws are in English, as the site publishes them.
+The laws are in English, as Tuvalu publishes them.
 
 ## Sources
 
 | Source | Kind | Past versions | Notes |
 | --- | --- | --- | --- |
-| [Tuvalu Legislation Online](https://www.tuvalu-legislation.tv) (Government of Tuvalu) | Official legislation site: the Revised Editions of 2008 and 2022 and later acts | yes, a version history per act and regulation | No API or bulk download; copyright is retained by the Government of Tuvalu, and the material may not be redistributed without its permission |
+| [Tuvalu Legislation Online](https://www.tuvalu-legislation.tv) (Government of Tuvalu) | Official legislation site: the Revised Editions of 2008 and 2022 and later acts | yes, a version history per act and regulation | Not used: copyright is retained by the Government of Tuvalu, and the material may not be redistributed without its permission |
+| [FAOLEX](https://faolex.fao.org/) (FAO) | Secondary copies: Revised Edition chapters, Acts, regulations and the Constitution of Tuvalu Act 2023 | 2008 and 2022 editions of some chapters | Used; non-commercial use with credit to FAO |
+| [WIPO Lex](https://www.wipo.int/wipolex/) (WIPO) | Secondary copies: the Constitution and Penal Code (2008 Revised Edition), intellectual property, trade and company laws | some | Used; free |
 
 ## Licence
 
-See [`LICENSE`](LICENSE). There is no legal text here; it will be added only with the Government of Tuvalu's permission. Lexifina's own contributions (the documentation and the tables) are CC0 1.0.
+See [`LICENSE`](LICENSE): the terms of each source, and why the official site is not used. Lexifina's own contributions (the arrangement of the history, the commit messages, the documentation and the tables) are CC0 1.0.
 
-No AI wrote legal text. The sources register was compiled by Claude Code running Claude Opus 5.5, with research sub-agents on the same model; no AI model runs when these files are built (see [`REPRODUCE.md`](REPRODUCE.md)).
+No AI wrote legal text. The sources register was compiled by Claude Code running Claude Opus 5.5, with research sub-agents on the same model; the build scripts were written by Claude Code, and no AI model runs when these files are built (see [`REPRODUCE.md`](REPRODUCE.md)).
 
 ## How it is checked
 

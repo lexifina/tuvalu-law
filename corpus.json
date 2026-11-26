@@ -1,0 +1,15 @@
+{
+  "corpus": "tv/national/acts",
+  "name": "Tuvalu: the Constitution, Revised Edition chapters, Acts and subsidiary legislation (secondary copies from FAOLEX and WIPO Lex)",
+  "label": "Tuvalu",
+  "language": "en",
+  "folders": [
+    "acts",
+    "constitution",
+    "revised-laws",
+    "subsidiary"
+  ],
+  "dates": {
+    "commit": "noon Pacific/Funafuti on the in-force day; Revised Edition texts on 31 December of the edition year"
+  }
+}
