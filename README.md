@@ -25,7 +25,7 @@ The laws are in English, as Tuvalu publishes them.
 
 See [`LICENSE`](LICENSE): the terms of each source, and why the official site is not used. Lexifina's own contributions (the arrangement of the history, the commit messages, the documentation and the tables) are CC0 1.0.
 
-No AI wrote legal text. The sources register was compiled by Claude Code running Claude Opus 5.5, with research sub-agents on the same model; the build scripts were written by Claude Code, and no AI model runs when these files are built (see [`REPRODUCE.md`](REPRODUCE.md)).
+No AI wrote legal text. The sources register was compiled by an AI model, with the same model; the build scripts were written by an AI model, and no AI model runs when these files are built (see [`REPRODUCE.md`](REPRODUCE.md)).
 
 ## How it is checked
 

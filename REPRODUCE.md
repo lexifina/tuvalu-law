@@ -2,7 +2,7 @@
 
 ## The first commits (28 October to 16 November 2026)
 
-1. The World Law Sources register (https://claude.ai/artifact/DdS9F6yqpPZtV2i7FGQhYZ, private to Lexifina) was compiled on 28 October 2026 by Claude Code running Claude Opus 5.5 (`claude-opus-5-5`), with research sub-agents on the same model. They read each source’s own pages, official descriptions, and Internet Archive copies for sites that block automated readers. Links were checked with curl.
+1. The World Law Sources register (https://claude.ai/artifact/DdS9F6yqpPZtV2i7FGQhYZ, private to Lexifina) was compiled on 28 October 2026 by an AI model, with the same model. They read each source’s own pages, official descriptions, and Internet Archive copies for sites that block automated readers. Links were checked with curl.
 2. The register rows were exported to `scripts/world-law/register.json` in the Lexifina repository (sha256 `d9227a6c3bb0ede0311f050e70af718ec0dfbec2248ea97e85efa8bb995caab1`).
 3. `python scripts/world-law/build_countries.py <out> --push` (script blob `05900382ae230db5d92569e1581ac13a5e7d8ce6`) wrote README.md, SOURCES.md, jurisdiction.json and this file for every country, committed them as one commit dated 2026-10-28T12:00:00+00:00 by Lexifina <world-law@lexifina.com>, and pushed each to a private repository under the lexifina organisation.
 
@@ -38,7 +38,7 @@ The scripts are in `scripts/tuvalu-law/secondary/` of the Lexifina repository.
 3. `commit.py run` writes each version into its folder, one file per section (a bare section number followed by its heading starts a section; the longest increasing run of section numbers is taken, so page numbers and the arrangement of sections fall out), and commits it on top of `main`, dated noon UTC+12:00 on its in-force day. Page furniture (running heads, `CAP.` lines, `Page N`, `2008 Revised Edition`) is dropped; nothing else in the text is changed.
 4. Held texts, with the reason, are listed in `data/held.json`.
 
-No AI model runs in these steps, and no AI wrote legal text. The scripts were written by Claude Code running Claude Opus 5.5.
+No AI model runs in these steps, and no AI wrote legal text. The scripts were written by an AI model
 
 ### Limits
 
